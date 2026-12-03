@@ -111,6 +111,7 @@ export interface Article {
   related?: LinkRef[];
   searchTerms?: string[];
   compareWith?: string[]; // device slugs, comparisons overview only
+  faq?: { q: string; a: string }[];
 }
 
 export interface SoftwareEntry {

@@ -6,7 +6,7 @@ section: guides
 type: guide
 order: 1
 summary: Take a new InkPad 4 from the box to a working reader, including the PocketBook account, the optional Adobe ID for DRM library books, and the bottom buttons.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 datePublished: 2026-09-01
 difficulty: Easy
 estimatedTime: 15 minutes
@@ -24,8 +24,8 @@ searchTerms:
   - skip account
   - inkpad 4 buttons
 related:
-  - text: "Get books onto the PocketBook InkPad 4"
-    href: /devices/pocketbook/pocketbook-inkpad-4/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
   - text: "Read PDFs and documents on the PocketBook InkPad 4"
     href: /devices/pocketbook/pocketbook-inkpad-4/guides/pdfs-and-documents/
 steps:

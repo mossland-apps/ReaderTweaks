@@ -6,7 +6,7 @@ section: guides
 type: guide
 order: 1
 summary: Take a new Era from the box to a working reader, including the PocketBook account, the optional Adobe ID for DRM library books, and the side buttons.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 datePublished: 2026-09-01
 difficulty: Easy
 estimatedTime: 15 minutes
@@ -25,8 +25,8 @@ searchTerms:
   - era buttons
   - era storage 16 64
 related:
-  - text: "Get books onto the PocketBook Era"
-    href: /devices/pocketbook/pocketbook-era/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
   - text: "Remap the page-turn buttons on the PocketBook Era"
     href: /devices/pocketbook/pocketbook-era/customization/key-mapping/
 steps:

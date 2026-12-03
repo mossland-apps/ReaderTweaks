@@ -10,7 +10,7 @@ summary: >-
 difficulty: Moderate
 estimatedTime: 20 minutes
 lastTested: 2026-08-30
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 searchTerms:
   - adobe drm
   - acsm file
@@ -121,8 +121,8 @@ recovery: >-
 related:
   - text: "Set up a new PocketBook InkPad 4"
     href: /devices/pocketbook/pocketbook-inkpad-4/guides/first-setup/
-  - text: "Get books onto the PocketBook InkPad 4"
-    href: /devices/pocketbook/pocketbook-inkpad-4/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
 ---
 
 The InkPad 4 opens Adobe-DRM library books without a computer, but only after it

@@ -10,7 +10,7 @@ summary: >-
 difficulty: Moderate
 estimatedTime: 20 minutes
 lastTested: 2026-08-26
-lastUpdated: 2026-08-28
+lastUpdated: 2026-12-02
 searchTerms:
   - adobe drm
   - acsm file
@@ -122,8 +122,8 @@ recovery: >-
 related:
   - text: "Set up a new PocketBook Verse Pro"
     href: /devices/pocketbook/pocketbook-verse-pro/guides/first-setup/
-  - text: "Get books onto the PocketBook Verse Pro"
-    href: /devices/pocketbook/pocketbook-verse-pro/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
 ---
 
 The Verse Pro is one of the few readers that opens Adobe-DRM library books

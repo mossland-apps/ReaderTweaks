@@ -6,7 +6,7 @@ section: guides
 type: guide
 order: 1
 summary: Take a new InkPad Color 3 from the box to a working reader, including the PocketBook account, the optional Adobe ID for DRM library books, and the colour-screen basics.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 datePublished: 2026-09-01
 difficulty: Easy
 estimatedTime: 15 minutes
@@ -25,8 +25,8 @@ searchTerms:
   - colour e-reader setup
   - inkpad color buttons
 related:
-  - text: "Get books onto the PocketBook InkPad Color 3"
-    href: /devices/pocketbook/pocketbook-inkpad-color-3/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
   - text: "Get the best from the colour screen on the PocketBook InkPad Color 3"
     href: /devices/pocketbook/pocketbook-inkpad-color-3/guides/colour-and-comics/
 steps:

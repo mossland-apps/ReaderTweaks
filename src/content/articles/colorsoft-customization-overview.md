@@ -4,7 +4,7 @@ device: colorsoft
 section: customization
 type: overview
 summary: The Colorsoft is a closed device, so customization is limited — but you can add your own fonts, tune the reading layout, pick highlight colours and deal with any lock-screen ads.
-lastUpdated: 2026-11-22
+lastUpdated: 2026-12-02
 order: 0
 ---
 
@@ -29,5 +29,5 @@ which means jailbreaking and is only possible on some Colorsoft models.
 
 ## Start here
 
-- **[Add your own fonts to the Kindle Colorsoft](/devices/kindle/colorsoft/customization/custom-fonts/)**
-- **[Lock-screen ads on the Kindle Colorsoft](/devices/kindle/colorsoft/customization/reduce-ads/)**
+- **[How to add your own fonts to a Kindle](/guides/kindle-custom-fonts/)**
+- **[Kindle lock-screen ads: check, remove or reduce them](/guides/kindle-lock-screen-ads/)**

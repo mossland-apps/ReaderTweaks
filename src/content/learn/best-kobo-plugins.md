@@ -2,13 +2,26 @@
 title: "The best Kobo mods: NickelMenu and the toolkit around it"
 summary: "Kobo has no official plugin system, but a small, stable set of community mods fixes most of Nickel's annoyances without leaving the stock reader. Here is the toolkit and how to install it."
 category: software
-lastUpdated: 2026-11-23
+lastUpdated: 2026-12-02
 order: 5
 relatedDevices:
   - libra-colour
   - clara-bw
   - sage
+faq:
+  - q: "Does Kobo support plugins?"
+    a: "Not officially. Instead, community mods extend Nickel, Kobo's own software. NickelMenu is the one most others build on."
+  - q: "What is the easiest way to install Kobo mods?"
+    a: "The KoboPatch Web UI, a browser tool that bundles NickelMenu, NickelClock, common patches, fonts and KOReader into one download for your model and firmware."
+  - q: "Do Kobo mods work on the 6.0 update?"
+    a: "Not yet. NickelMenu, NickelClock, NickelTypeFix, NickelHome and the KoboPatch Web UI are built for Kobo's 4.x software."
+  - q: "Will a Kobo update remove my mods?"
+    a: "It can switch off KFMon and occasionally a patch, and kobopatch patches need reapplying for the new firmware. NickelMenu itself is designed to persist."
 ---
+
+**The short answer:** Kobo has no official plugins, but community mods extend
+Kobo's own software on its 4.x versions. Start with **NickelMenu**; the easiest
+way to install it and the other mods is the KoboPatch Web UI.
 
 Kobo does not have plugins in the way a phone does. What it has is a community
 that patches and extends **Nickel** — the stock software — with a handful of

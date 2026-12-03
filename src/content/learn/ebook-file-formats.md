@@ -2,9 +2,13 @@
 title: "EPUB, MOBI, AZW3, PDF: which ebook format to use"
 summary: "A plain guide to the formats your reader accepts, which one to keep your books in, and when conversion helps or hurts."
 category: formats
-lastUpdated: 2026-08-05
+lastUpdated: 2026-12-02
 order: 4
 ---
+
+**The short answer:** keep your library in **EPUB**. It is the open standard,
+and every major e-reader reads it directly except Kindles, which take it through
+Send to Kindle or a Calibre conversion.
 
 ## The formats you will meet
 

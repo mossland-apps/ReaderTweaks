@@ -5,12 +5,13 @@ import Breadcrumbs from '../../../../../components/Breadcrumbs.astro';
 import GuideMeta from '../../../../../components/GuideMeta.astro';
 import GuideSteps from '../../../../../components/GuideSteps.astro';
 import TroubleshootingArticle from '../../../../../components/TroubleshootingArticle.astro';
+import FaqSection from '../../../../../components/FaqSection.astro';
 import { loadBrands, loadDevices, toArticle, toTroubleshooting } from '../../../../../lib/content';
 import { getSection } from '../../../../../lib/sections';
 import { deviceHref, sectionHref } from '../../../../../lib/devices';
 import { externalLinkAttrs } from '../../../../../lib/links';
 import { deviceTrail } from '../../../../../lib/breadcrumbs';
-import { articleJsonLd, breadcrumbJsonLd, canonical } from '../../../../../lib/seo';
+import { articleJsonLd, breadcrumbJsonLd, canonical, faqJsonLd, orgRef } from '../../../../../lib/seo';
 import { howToJsonLd } from '../../../../../lib/guide';
 
 export async function getStaticPaths() {
@@ -85,6 +86,8 @@ if (kind === 'guide') {
         lastUpdated: guide.lastUpdated,
       }),
   );
+  const faqLd = faqJsonLd(guide.faq);
+  if (faqLd) jsonLd.push(faqLd);
 } else {
   const ts = toTroubleshooting(entry);
   jsonLd.push({
@@ -95,6 +98,8 @@ if (kind === 'guide') {
     mainEntityOfPage: canonical(path),
     dateModified: ts.lastUpdated.toISOString(),
     proficiencyLevel: ts.difficulty,
+    author: orgRef(),
+    publisher: orgRef(),
   });
 }
 
@@ -132,6 +137,8 @@ const tsEntry = kind === 'troubleshooting' ? toTroubleshooting(entry) : null;
           )}
 
           {guide.steps && guide.steps.length > 0 && <GuideSteps steps={guide.steps} />}
+
+          {guide.faq && guide.faq.length > 0 && <FaqSection items={guide.faq} />}
 
           {guide.nextStep && (
             <a class="nextstep" href={guide.nextStep.href} {...externalLinkAttrs(guide.nextStep.href, { class: 'nextstep' })}>

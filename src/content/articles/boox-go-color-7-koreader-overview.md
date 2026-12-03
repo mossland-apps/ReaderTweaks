@@ -4,7 +4,7 @@ device: boox-go-color-7
 section: koreader
 type: overview
 summary: KOReader runs on the Go Color 7 as a normal Android app — install it from F-Droid or the official APK, no jailbreak. Here is why you might and what to set.
-lastUpdated: 2026-11-23
+lastUpdated: 2026-12-02
 order: 0
 software: KOReader
 softwareVersion: "2026.07.1"
@@ -36,4 +36,4 @@ cover store books, so the reasons to add KOReader are specific:
 
 ## Start here
 
-- **[Install KOReader on the BOOX Go Color 7](/devices/boox/boox-go-color-7/koreader/install/)**
+- **[How to install KOReader on a BOOX e-reader](/guides/koreader-on-boox/)**

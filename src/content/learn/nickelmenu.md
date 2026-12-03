@@ -2,12 +2,25 @@
 title: "NickelMenu on Kobo: what it is, how to install it, and how to set it up"
 summary: "NickelMenu adds your own items to the Kobo's menus — a Wi-Fi toggle, a reboot button, a KOReader launcher. How to install it over USB, write the config file, and remove it again. Plus how it differs from KFMon."
 category: software
-lastUpdated: 2026-11-23
+lastUpdated: 2026-12-02
 order: 7
 relatedDevices:
   - libra-colour
   - clara-bw
   - sage
+faq:
+  - q: "What is NickelMenu?"
+    a: "A free add-on that adds your own items to the menus of Kobo's reading software, such as a Wi-Fi toggle, a reboot button or a KOReader launcher."
+  - q: "Does NickelMenu work on Kobo 6.0?"
+    a: "Not officially. NickelMenu supports Kobo's 4.x software (4.6 and newer). Support for 5.x and 6.0 was unreleased work in progress at the time of writing."
+  - q: "Where is the NickelMenu config file?"
+    a: "In the .adds/nm/ folder on the Kobo drive. NickelMenu reads any plain-text file there; \"config\" is a common name."
+  - q: "How do I uninstall NickelMenu?"
+    a: "Create an empty file named \"uninstall\" in the .adds/nm/ folder, then restart the Kobo."
+  - q: "What is the difference between NickelMenu and KFMon?"
+    a: "KFMon launches an app when you open a special picture \"book\" in your library. NickelMenu adds menu items. They work together, and a NickelMenu line can start KOReader directly."
+  - q: "Does NickelMenu survive a Kobo update?"
+    a: "Yes, on the 4.x software it supports. NickelMenu persists between firmware upgrades, and updating NickelMenu itself keeps your configuration."
 ---
 
 **NickelMenu** is a small, free add-on that adds custom items to the menus of

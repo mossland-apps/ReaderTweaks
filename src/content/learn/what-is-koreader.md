@@ -2,11 +2,24 @@
 title: "What is KOReader, and should you install it?"
 summary: "KOReader is a free, open-source reading app that runs on almost every e-reader. Here is what it does, what it does not, and who it is for."
 category: koreader
-lastUpdated: 2026-11-23
+lastUpdated: 2026-12-02
 order: 10
 relatedDevices:
   - libra-colour
   - clara-bw
+faq:
+  - q: "Is KOReader free and open source?"
+    a: "Yes. It costs nothing, has no ads or account, and its code is public under the AGPL-3.0 licence."
+  - q: "Is KOReader safe?"
+    a: "The app itself is, if you download it from the official sources: the KOReader releases page on GitHub, or F-Droid for Android. On a Kindle the risk is the jailbreak needed to install it, not KOReader."
+  - q: "Is KOReader worth it?"
+    a: "For people who adjust typography, read lots of PDFs or comics, or use several devices, usually yes. If you are happy with your stock reader, it adds complexity for little gain."
+  - q: "Is KOReader on the Google Play Store or the App Store?"
+    a: "No. On Android it comes from F-Droid or GitHub, and there is no iPhone or iPad version."
+  - q: "Which devices does KOReader run on?"
+    a: "Kobo, Kindle (after a jailbreak), PocketBook, Android devices including BOOX, reMarkable tablets and Linux computers. See [how to install KOReader on any device](/guides/install-koreader-any-device/)."
+  - q: "Can I remove KOReader?"
+    a: "On Kobo and PocketBook, yes, by deleting its folder; the stock software was never replaced. On a Kindle, a firmware update removes it whether you want it to or not."
 ---
 
 KOReader is a free reading application maintained by volunteers. It runs on Kobo,
@@ -31,22 +44,6 @@ instead of — the software your reader shipped with.
   undone by firmware updates.
 - If the stock reader already does what you need, KOReader is optional, not
   mandatory.
-
-## Common questions
-
-- **Is KOReader free and open source?** Yes. It costs nothing, has no ads or
-  account, and its code is public under the AGPL-3.0 licence.
-- **Is it safe?** The app itself is, if you download it from the official
-  sources: the KOReader releases page on GitHub, or F-Droid for Android. The
-  risk on a Kindle is the jailbreak needed to install it, not KOReader.
-- **Is it worth it?** For people who fiddle with typography, read lots of PDFs or
-  comics, or use several devices, usually yes. For someone happy with the stock
-  reader, it adds complexity for little gain.
-- **Is it on the Google Play Store or the App Store?** No. On Android it comes
-  from F-Droid or GitHub, and there is no iPhone or iPad version.
-- **Can I remove it?** On Kobo and PocketBook, yes, by deleting its folder; the
-  stock software was never replaced. On a Kindle, a firmware update removes it
-  whether you want it to or not.
 
 ## The short version
 

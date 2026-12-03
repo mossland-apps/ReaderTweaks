@@ -10,7 +10,7 @@ summary: >-
 difficulty: Easy
 estimatedTime: 10 minutes
 lastTested: 2026-11-22
-lastUpdated: 2026-11-22
+lastUpdated: 2026-12-02
 searchTerms:
   - colorsoft yellow band
   - colorsoft yellow screen
@@ -108,8 +108,8 @@ recovery: >-
 related:
   - text: "Get the most from the Colorsoft's colour screen"
     href: /devices/kindle/colorsoft/guides/colour-screen/
-  - text: "Send books to the Kindle Colorsoft with Calibre"
-    href: /devices/kindle/colorsoft/calibre/send-books/
+  - text: "How to send books to a Kindle with Calibre"
+    href: /guides/calibre-kindle/
 ---
 
 Start with the warm light. It is behind more "yellow screen" reports than

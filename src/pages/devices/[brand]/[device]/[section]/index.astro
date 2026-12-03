@@ -4,6 +4,7 @@ import BaseLayout from '../../../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../../../components/Breadcrumbs.astro';
 import CompareTable from '../../../../../components/CompareTable.astro';
 import AccessoryList from '../../../../../components/AccessoryList.astro';
+import FaqSection from '../../../../../components/FaqSection.astro';
 import {
   loadBrands,
   loadDevices,
@@ -20,7 +21,7 @@ import {
 import { comparisonTargets } from '../../../../../lib/compare';
 import { deviceTrail } from '../../../../../lib/breadcrumbs';
 import { formatMonthYear } from '../../../../../lib/format';
-import { breadcrumbJsonLd } from '../../../../../lib/seo';
+import { breadcrumbJsonLd, faqJsonLd } from '../../../../../lib/seo';
 
 export async function getStaticPaths() {
   const devices = await loadDevices();
@@ -76,6 +77,8 @@ if (overview) {
 }
 
 const trail = deviceTrail(brand, device, sectionSlug as any);
+const overviewFaq = overview?.faq ?? [];
+const faqLd = faqJsonLd(overviewFaq);
 const hasContent =
   list.length > 0 ||
   troubleshooting.length > 0 ||
@@ -89,7 +92,7 @@ const hasContent =
   description={`${section.blurb} For the ${device.name}.`}
   path={sectionHref(device, sectionSlug as any)}
   activeNav="devices"
-  jsonLd={breadcrumbJsonLd(trail)}
+  jsonLd={faqLd ? [breadcrumbJsonLd(trail), faqLd] : breadcrumbJsonLd(trail)}
 >
   <article class="section">
     <div class={`wrap narrow${sectionSlug === 'comparisons' ? ' narrow--wide' : ''}`}>
@@ -104,6 +107,8 @@ const hasContent =
       {OverviewBody && (
         <div class="prose"><OverviewBody /></div>
       )}
+
+      <FaqSection items={overviewFaq} />
 
       {compareDevices.length > 1 && (
         <>

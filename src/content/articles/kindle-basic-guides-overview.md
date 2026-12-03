@@ -4,7 +4,7 @@ device: kindle-basic
 section: guides
 type: overview
 summary: The general how-to articles for the entry Kindle — first-time setup and getting your own books on — separate from the Calibre and KOReader sections.
-lastUpdated: 2026-08-30
+lastUpdated: 2026-12-02
 order: 0
 ---
 
@@ -20,5 +20,5 @@ reading app and its trade-offs.
 
 - **[Set up a new basic Kindle](/devices/kindle/kindle-basic/guides/first-setup/)**
   — registration, Wi-Fi, and what the lock-screen ads are.
-- **[Get your own EPUB books onto the basic Kindle](/devices/kindle/kindle-basic/guides/send-to-kindle/)**
-  — the Send to Kindle service by email, app and browser.
+- **[Send to Kindle: get your own books onto any Kindle](/guides/send-to-kindle/)**
+  — the app, browser and email methods, which work the same on every Kindle.

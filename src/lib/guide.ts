@@ -1,5 +1,5 @@
 import type { Article } from './types';
-import { SITE, canonical } from './seo';
+import { canonical, orgRef } from './seo';
 
 /**
  * Turn a loose human duration ("20 minutes", "1 hour 30 minutes") into an
@@ -29,7 +29,7 @@ export function howToJsonLd(guide: Article, path: string): JsonLd | null {
     name: guide.title,
     description: guide.summary,
     mainEntityOfPage: canonical(path),
-    publisher: { '@type': 'Organization', name: SITE.name, url: `${SITE.url}/` },
+    publisher: orgRef(),
     step: guide.steps.map((s, i) => ({
       '@type': 'HowToStep',
       position: i + 1,

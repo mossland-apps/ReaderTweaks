@@ -4,7 +4,7 @@ device: paperwhite
 section: customization
 type: overview
 summary: The Paperwhite is a closed device, so customization is limited — but you can change the lock screen, add your own fonts, and tune the reading layout.
-lastUpdated: 2026-08-26
+lastUpdated: 2026-12-02
 order: 0
 ---
 
@@ -26,5 +26,5 @@ which means jailbreaking.
 
 ## Start here
 
-- **[Reduce the lock-screen ads on the Kindle Paperwhite](/devices/kindle/paperwhite/customization/reduce-ads/)**
-- **[Add your own fonts to the Kindle Paperwhite](/devices/kindle/paperwhite/customization/custom-fonts/)**
+- **[Kindle lock-screen ads: check, remove or reduce them](/guides/kindle-lock-screen-ads/)**
+- **[How to add your own fonts to a Kindle](/guides/kindle-custom-fonts/)**

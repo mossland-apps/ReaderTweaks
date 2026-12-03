@@ -2,16 +2,28 @@
 title: "KOReader vs the Kindle reader: is it worth it?"
 summary: "On a Kindle, running KOReader means jailbreaking and managing firmware forever. Here is what you gain over Amazon's reader, what you lose, and who should actually bother."
 category: koreader
-lastUpdated: 2026-09-02
+lastUpdated: 2026-12-02
 order: 23
 relatedDevices:
   - paperwhite
   - kindle-basic
+faq:
+  - q: "Can KOReader open Kindle store books?"
+    a: "No. KOReader cannot open DRM-locked Kindle purchases or sync with Amazon. Most people read store books in the Kindle reader and their own files in KOReader."
+  - q: "Is KOReader better than the Kindle reader?"
+    a: "For typography, custom fonts, EPUB, PDFs and comics, yes. For Kindle store purchases and Whispersync, the Kindle reader is the only option."
+  - q: "Is it easier to run KOReader on a Kobo than a Kindle?"
+    a: "Yes. On a Kobo it installs by copying a package, with no jailbreak and no need to block firmware updates."
 ---
 
+**The short answer:** for your own EPUBs, PDFs and comics, KOReader is the
+better reader. But on a Kindle it needs a jailbreak and careful firmware
+management, and it cannot open Kindle store books — so it is worth it only if
+most of what you read is your own files.
+
 On a Kobo, KOReader is a fifteen-minute sideload. On a Kindle it is not: you have
-to [jailbreak the device](/guides/koreader-on-kindle-2026/), and then keep it on
-old firmware forever, because an update removes the jailbreak. That cost changes
+to [jailbreak the device](/guides/koreader-on-kindle-2026/), and then keep
+firmware updates blocked, because an update removes the jailbreak. That cost changes
 the calculation, so weigh it before you start.
 
 ## What KOReader gives you over Amazon's reader
@@ -49,7 +61,7 @@ the calculation, so weigh it before you start.
   Paperwhite running KOReader is a lovely reader.
 - **Probably not**, if you mostly buy from the Kindle store, or you want a device
   you never have to think about. The stock reader plus
-  [Send to Kindle](/devices/kindle/paperwhite/guides/send-to-kindle/) for the odd
+  [Send to Kindle](/guides/send-to-kindle/) for the odd
   EPUB is the calmer choice.
 - **Consider a Kobo instead.** If KOReader is the goal, a Kobo runs it with no
   jailbreak and no firmware anxiety. Many people who want KOReader on a Kindle

@@ -115,8 +115,8 @@ recovery: >-
 related:
   - text: "Kindle Paperwhite won't connect to Wi-Fi"
     href: /devices/kindle/paperwhite/troubleshooting/wifi-wont-connect/
-  - text: "Get your own EPUB books onto the Kindle Paperwhite"
-    href: /devices/kindle/paperwhite/guides/send-to-kindle/
+  - text: "Send to Kindle: get your own books onto any Kindle"
+    href: /guides/send-to-kindle/
 ---
 
 If the decision tree does not point you somewhere, start with Fix 1 — a sync

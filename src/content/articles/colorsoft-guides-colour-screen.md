@@ -6,7 +6,7 @@ section: guides
 type: guide
 order: 3
 summary: What the Colorsoft's colour screen is good at — covers, highlights, comics, children's books and charts — how to set it up, and what to expect from colour e-ink.
-lastUpdated: 2026-11-22
+lastUpdated: 2026-12-02
 datePublished: 2026-11-22
 difficulty: Easy
 estimatedTime: 15 minutes
@@ -25,8 +25,8 @@ searchTerms:
 related:
   - text: "The Colorsoft screen looks yellow, dull or uneven"
     href: /devices/kindle/colorsoft/troubleshooting/colour-looks-wrong/
-  - text: "Send books to the Kindle Colorsoft with Calibre"
-    href: /devices/kindle/colorsoft/calibre/send-books/
+  - text: "How to send books to a Kindle with Calibre"
+    href: /guides/calibre-kindle/
 steps:
   - instruction: Set your expectations for colour e-ink
     detail: >-

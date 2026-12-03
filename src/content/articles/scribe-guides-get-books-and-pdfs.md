@@ -6,7 +6,7 @@ section: guides
 type: guide
 order: 2
 summary: Use Send to Kindle for EPUB and documents, and understand how PDFs behave on the Scribe — they keep their layout and can be marked up, but do not reflow.
-lastUpdated: 2026-11-22
+lastUpdated: 2026-12-02
 datePublished: 2026-08-29
 software: Send to Kindle
 difficulty: Easy
@@ -25,8 +25,10 @@ searchTerms:
   - approved sender
   - reflow pdf
 related:
-  - text: "Send books to the Kindle Scribe with Calibre"
-    href: /devices/kindle/scribe/calibre/send-books/
+  - text: "Send to Kindle: get your own books onto any Kindle"
+    href: /guides/send-to-kindle/
+  - text: "How to send books to a Kindle with Calibre"
+    href: /guides/calibre-kindle/
   - text: "Notebooks and writing on book pages on the Kindle Scribe"
     href: /devices/kindle/scribe/guides/notebooks-and-writing/
 steps:

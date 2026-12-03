@@ -4,7 +4,7 @@ device: scribe
 section: customization
 type: overview
 summary: The Scribe is a closed device with a small customization surface — you can add your own fonts, pick notebook templates, and set the pen shortcut button.
-lastUpdated: 2026-08-29
+lastUpdated: 2026-12-02
 order: 0
 ---
 
@@ -27,5 +27,5 @@ Running KOReader, which is how you would get real typography control on a Kobo,
 
 ## Start here
 
-- **[Add your own fonts to the Kindle Scribe](/devices/kindle/scribe/customization/custom-fonts/)**
+- **[How to add your own fonts to a Kindle](/guides/kindle-custom-fonts/)**
 - **[Choose and use notebook templates on the Kindle Scribe](/devices/kindle/scribe/customization/notebook-templates/)**

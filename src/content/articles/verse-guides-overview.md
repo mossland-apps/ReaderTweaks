@@ -4,7 +4,7 @@ device: pocketbook-verse
 section: guides
 type: overview
 summary: The general how-to articles for the Verse — first-time setup, loading books in almost any format, and reading borrowed library books on the device.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 order: 0
 ---
 
@@ -21,7 +21,7 @@ fonts, remapping the buttons and the sleep screen.
 
 - **[Set up a new PocketBook Verse](/devices/pocketbook/pocketbook-verse/guides/first-setup/)**
   — accounts, Wi-Fi, and the Adobe ID for library books.
-- **[Get books onto the PocketBook Verse](/devices/pocketbook/pocketbook-verse/guides/get-books-on/)**
+- **[How to get books onto a PocketBook](/guides/pocketbook-get-books-on/)**
   — USB, the Send-to-PocketBook email service, microSD and cloud sync.
 - **[Read library books on the PocketBook Verse](/devices/pocketbook/pocketbook-verse/guides/library-books/)**
   — Libby, Adobe DRM, and the ".acsm" file.

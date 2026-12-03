@@ -2,7 +2,7 @@
 title: "How to install KOReader on any device: Kobo, Kindle, PocketBook, BOOX, Android and more"
 summary: "Where to download KOReader safely, which package your device needs, and how the install works on each platform — including the honest answers for iPhone, iPad, Windows and the newest Kindles and Kobos."
 category: koreader
-lastUpdated: 2026-11-23
+lastUpdated: 2026-12-02
 order: 10.5
 relatedDevices:
   - libra-colour
@@ -11,6 +11,19 @@ relatedDevices:
   - boox-go-color-7
   - pocketbook-verse
   - remarkable-2
+faq:
+  - q: "What is the latest version of KOReader?"
+    a: "At the time of writing, the current stable release is 2026.07.1, released in August 2026. Check the KOReader releases page on GitHub for anything newer."
+  - q: "Do I need to jailbreak a device to install KOReader?"
+    a: "Only on a Kindle. Kobo, PocketBook and Android devices install it without any unlock. reMarkable tablets use community tools, and the Paper Pro family also needs developer mode."
+  - q: "Where do I download KOReader for Android?"
+    a: "From F-Droid, or the APK on KOReader's GitHub releases page. KOReader is not on the Google Play Store. For most devices, choose the arm APK."
+  - q: "Which KOReader file do I need for my Kobo?"
+    a: "Newer Kobos (Libra Colour, Clara Colour and Clara BW) need the package with \"kobov5\" in its name. Older Kobos use the plain \"kobo\" package."
+  - q: "Can I install KOReader on an iPhone or iPad?"
+    a: "No. There is no official KOReader for iOS or iPadOS, and App Store apps with similar names are not KOReader."
+  - q: "Is there a KOReader for Windows or Mac?"
+    a: "There is no native Windows version, and at the time of writing macOS has only unsigned development builds. Linux has official AppImage, Flatpak and Debian packages."
 ---
 
 KOReader is free and open source (licensed under the AGPL-3.0). The current
@@ -98,7 +111,7 @@ Do not mix the two: an F-Droid copy and a GitHub copy are signed differently, so
 one will not update the other. Uninstall first if you switch.
 
 On a BOOX, set the e-ink refresh mode for KOReader in BOOX's app settings
-afterwards. See [our BOOX pages](/devices/boox/).
+afterwards. Full steps: [how to install KOReader on a BOOX](/guides/koreader-on-boox/).
 
 ## reMarkable
 

@@ -4,7 +4,7 @@ device: paperwhite
 section: guides
 type: overview
 summary: The general how-to articles for the Paperwhite — first-time setup and getting your own books onto it — separate from the Calibre and KOReader sections.
-lastUpdated: 2026-08-26
+lastUpdated: 2026-12-02
 order: 0
 ---
 
@@ -20,5 +20,5 @@ reading app and its trade-offs.
 
 - **[Set up a new Kindle Paperwhite](/devices/kindle/paperwhite/guides/first-setup/)**
   — registration, Wi-Fi, and what the lock-screen ads actually are.
-- **[Get your own EPUB books onto the Kindle Paperwhite](/devices/kindle/paperwhite/guides/send-to-kindle/)**
-  — the Send to Kindle service by email, app and browser.
+- **[Send to Kindle: get your own books onto any Kindle](/guides/send-to-kindle/)**
+  — the app, browser and email methods, which work the same on every Kindle.

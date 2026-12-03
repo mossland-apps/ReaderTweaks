@@ -4,7 +4,7 @@ device: kindle-basic
 section: customization
 type: overview
 summary: The entry Kindle is a closed device with a small customization surface — you can deal with the ads, add your own fonts, and adjust the reading layout.
-lastUpdated: 2026-08-30
+lastUpdated: 2026-12-02
 order: 0
 ---
 
@@ -25,5 +25,5 @@ For anything beyond that, the honest answer is
 
 ## Start here
 
-- **[Reduce the lock-screen ads on the basic Kindle](/devices/kindle/kindle-basic/customization/reduce-ads/)**
-- **[Add your own fonts to the basic Kindle](/devices/kindle/kindle-basic/customization/custom-fonts/)**
+- **[Kindle lock-screen ads: check, remove or reduce them](/guides/kindle-lock-screen-ads/)**
+- **[How to add your own fonts to a Kindle](/guides/kindle-custom-fonts/)**

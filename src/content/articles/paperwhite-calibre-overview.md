@@ -4,7 +4,7 @@ device: paperwhite
 section: calibre
 type: overview
 summary: How Calibre connects to the Paperwhite, which format to send, and when the KFX plugin is worth adding.
-lastUpdated: 2026-08-26
+lastUpdated: 2026-12-02
 order: 0
 software: Calibre
 softwareVersion: "7.21"
@@ -32,4 +32,4 @@ the box, and it can also send books wirelessly to your Kindle email address.
 
 ## Start here
 
-- **[Send books to the Kindle Paperwhite with Calibre](/devices/kindle/paperwhite/calibre/send-books/)**
+- **[How to send books to a Kindle with Calibre](/guides/calibre-kindle/)**

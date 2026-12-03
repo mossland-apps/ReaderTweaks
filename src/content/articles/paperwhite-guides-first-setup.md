@@ -6,7 +6,7 @@ section: guides
 type: guide
 order: 1
 summary: Register a new Paperwhite, connect it to Wi-Fi, and understand the lock-screen ads and what removing them costs.
-lastUpdated: 2026-08-26
+lastUpdated: 2026-12-02
 datePublished: 2026-08-26
 difficulty: Easy
 estimatedTime: 15 minutes
@@ -24,10 +24,10 @@ searchTerms:
   - skip registration
   - deregister
 related:
-  - text: "Get your own EPUB books onto the Kindle Paperwhite"
-    href: /devices/kindle/paperwhite/guides/send-to-kindle/
-  - text: "Reduce the lock-screen ads on the Kindle Paperwhite"
-    href: /devices/kindle/paperwhite/customization/reduce-ads/
+  - text: "Send to Kindle: get your own books onto any Kindle"
+    href: /guides/send-to-kindle/
+  - text: "Kindle lock-screen ads: check, remove or reduce them"
+    href: /guides/kindle-lock-screen-ads/
 steps:
   - instruction: Charge the Paperwhite before setup
     detail: >-
@@ -65,8 +65,8 @@ steps:
     detail: >-
       On a computer, go to "Manage Your Content and Devices" in your Amazon
       account, open the Devices tab, select the Kindle, and look for "Special
-      Offers" with an option to unsubscribe for a one-time fee (around 20 US
-      dollars). After you pay and the Kindle syncs over Wi-Fi, the sleep screen
+      Offers" with an option to unsubscribe for a one-time fee. After you pay
+      and the Kindle syncs over Wi-Fi, the sleep screen
       switches to book covers or Amazon artwork.
   - instruction: Set the front light and warm light
     detail: >-

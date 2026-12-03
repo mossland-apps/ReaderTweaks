@@ -1,0 +1,57 @@
+---
+/**
+ * "Common questions" block. Each answer is a short paragraph; simple markdown
+ * links ([text](/path/)) are rendered as links. The same items feed the page's
+ * FAQPage structured data (see faqJsonLd), so keep answers self-contained.
+ */
+import type { FaqItem } from '../lib/seo';
+import { externalLinkAttrs } from '../lib/links';
+
+interface Props {
+  items: FaqItem[];
+  heading?: string;
+}
+const { items, heading = 'Common questions' } = Astro.props;
+
+type Part = { text: string; href?: string };
+function parts(md: string): Part[] {
+  const out: Part[] = [];
+  const re = /\[([^\]]+)\]\(([^)]+)\)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(md))) {
+    if (m.index > last) out.push({ text: md.slice(last, m.index) });
+    out.push({ text: m[1], href: m[2] });
+    last = m.index + m[0].length;
+  }
+  if (last < md.length) out.push({ text: md.slice(last) });
+  return out;
+}
+---
+
+{items.length > 0 && (
+  <section class="faq" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">{heading}</h2>
+    <dl>
+      {items.map((it) => (
+        <div class="faq__item">
+          <dt>{it.q}</dt>
+          <dd>
+            {parts(it.a).map((p) =>
+              p.href ? <a href={p.href} {...externalLinkAttrs(p.href)}>{p.text}</a> : p.text,
+            )}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+)}
+
+<style>
+  .faq { margin-top: 2.5rem; }
+  .faq dl { margin: 1rem 0 0; }
+  .faq__item { padding: 1rem 0; border-top: 1px solid var(--rule); }
+  .faq__item:last-child { border-bottom: 1px solid var(--rule); }
+  .faq dt { font-weight: 700; color: var(--ink); margin-bottom: 0.35rem; }
+  .faq dd { margin: 0; color: var(--ink-soft); line-height: 1.6; }
+</style>

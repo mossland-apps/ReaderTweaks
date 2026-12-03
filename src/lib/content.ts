@@ -66,6 +66,7 @@ export function toArticle(entry: CollectionEntry<'articles'>): Article {
     related: entry.data.related,
     searchTerms: entry.data.searchTerms,
     compareWith: entry.data.compareWith?.map((r) => r.slug),
+    faq: entry.data.faq,
   };
 }
 

@@ -4,7 +4,7 @@ device: pocketbook-era
 section: guides
 type: overview
 summary: The general how-to articles for the Era — first-time setup, loading books in almost any format, and its speaker-and-Bluetooth audio features.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 order: 0
 ---
 
@@ -21,7 +21,7 @@ remapping the buttons and the sleep screen.
 
 - **[Set up a new PocketBook Era](/devices/pocketbook/pocketbook-era/guides/first-setup/)**
   — accounts, Wi-Fi, and the Adobe ID for library books.
-- **[Get books onto the PocketBook Era](/devices/pocketbook/pocketbook-era/guides/get-books-on/)**
+- **[How to get books onto a PocketBook](/guides/pocketbook-get-books-on/)**
   — USB, the Send-to-PocketBook email service, and cloud sync.
 - **[Read aloud and play audiobooks on the PocketBook Era](/devices/pocketbook/pocketbook-era/guides/audio-and-tts/)**
   — text-to-speech, your own audio files, the speaker and Bluetooth.

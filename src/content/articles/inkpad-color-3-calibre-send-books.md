@@ -6,7 +6,7 @@ section: calibre
 type: guide
 order: 1
 summary: Add EPUB books to Calibre and copy them to the InkPad Color 3 over USB. No conversion is needed, and wireless sending is available through the email plugin.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 datePublished: 2026-09-01
 software: Calibre
 softwareVersion: "7.21"
@@ -22,8 +22,8 @@ prerequisites:
   - text: "Calibre and the PocketBook InkPad Color 3 — formats and when it helps"
     href: /devices/pocketbook/pocketbook-inkpad-color-3/calibre/
 related:
-  - text: "Get books onto the PocketBook InkPad Color 3"
-    href: /devices/pocketbook/pocketbook-inkpad-color-3/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
   - text: "Calibre basics: managing your own ebook library"
     href: /guides/calibre-basics/
 searchTerms:

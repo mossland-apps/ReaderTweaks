@@ -2,13 +2,24 @@
 title: "KOReader vs Nickel: which reader to use on a Kobo"
 summary: "Nickel is Kobo's own software. KOReader is the community alternative that runs alongside it. Here is what each does better, and why most Kobo tinkerers end up using both."
 category: koreader
-lastUpdated: 2026-09-02
+lastUpdated: 2026-12-02
 order: 22
 relatedDevices:
   - libra-colour
   - clara-bw
   - sage
+faq:
+  - q: "Does installing KOReader replace Nickel on a Kobo?"
+    a: "No. It adds an icon that switches to KOReader, and closing KOReader returns you to Nickel."
+  - q: "Can KOReader read Kobo store or library books?"
+    a: "No. DRM-locked store purchases and OverDrive or Libby loans only open in Nickel."
+  - q: "Is KOReader better than Nickel for PDFs and comics?"
+    a: "Yes. KOReader handles CBZ, CBR, DjVu and PDFs, with crop and column support, far better than Nickel."
 ---
+
+**The short answer:** most Kobo owners who install KOReader use both — Nickel
+for Kobo store and library books, and KOReader for their own EPUBs, PDFs and
+comics. Installing KOReader does not remove Nickel.
 
 **Nickel** is the name of the software your Kobo shipped with — the home screen,
 the store, the reader. **KOReader** is a separate reading app you can

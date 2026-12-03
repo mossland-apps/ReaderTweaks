@@ -23,8 +23,8 @@ searchTerms:
   - deregister
   - colour kindle setup
 related:
-  - text: "Get your own books onto the Kindle Colorsoft"
-    href: /devices/kindle/colorsoft/guides/send-to-kindle/
+  - text: "Send to Kindle: get your own books onto any Kindle"
+    href: /guides/send-to-kindle/
   - text: "Get the most from the Colorsoft's colour screen"
     href: /devices/kindle/colorsoft/guides/colour-screen/
 steps:

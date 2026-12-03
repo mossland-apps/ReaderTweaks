@@ -2,11 +2,20 @@
 title: "Sync your reading position between devices with KOReader"
 summary: "KOReader's Progress Sync plugin keeps your place in a book in step across every device running KOReader. Here is how it works, what it does and does not sync, and whether to self-host."
 category: koreader
-lastUpdated: 2026-09-02
+lastUpdated: 2026-12-02
 order: 18
 relatedDevices:
   - libra-colour
   - clara-bw
+faq:
+  - q: "Does KOReader sync highlights between devices?"
+    a: "No. Progress Sync only syncs your reading position. Bookmarks, highlights, notes and settings stay on each device."
+  - q: "Does KOReader upload my books when it syncs?"
+    a: "No. It sends a hash that identifies the document, plus your position, over HTTPS. No filename and no content."
+  - q: "Is the KOReader sync server free?"
+    a: "Yes. The public server is free and run by the KOReader project on a best-effort basis. You can also host the official sync server yourself."
+  - q: "Why is my KOReader position not syncing?"
+    a: "Both devices must use the same KOReader account and the same file. A book that was converted or re-downloaded can hash differently and start a fresh position."
 ---
 
 If you read the same book on a Kobo at home and a phone on the train, KOReader's

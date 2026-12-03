@@ -4,7 +4,7 @@ device: boox-go-6
 section: koreader
 type: overview
 summary: KOReader runs on the Go 6 as a normal Android app — install it from F-Droid or the official APK, no jailbreak. Here is why you might and what to set.
-lastUpdated: 2026-11-23
+lastUpdated: 2026-12-02
 order: 0
 software: KOReader
 softwareVersion: "2026.07.1"
@@ -35,4 +35,4 @@ to register, and the stock BOOX software is untouched.
 
 ## Start here
 
-- **[Install KOReader on the BOOX Go 6](/devices/boox/boox-go-6/koreader/install/)**
+- **[How to install KOReader on a BOOX e-reader](/guides/koreader-on-boox/)**

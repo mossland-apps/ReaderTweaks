@@ -109,6 +109,8 @@ const articles = defineCollection({
     searchTerms: z.array(z.string()).default([]),
     // Comparisons overview only: which devices the spec table should show.
     compareWith: z.array(reference('devices')).default([]),
+    // Short Q&A shown as "Common questions" and emitted as FAQPage structured data.
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
   }),
 });
 
@@ -181,6 +183,7 @@ const learn = defineCollection({
     order: z.number().default(0),
     draft: z.boolean().default(false),
     relatedDevices: z.array(reference('devices')).default([]),
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     author: z.string().default('ReaderTweaks'),
   }),
 });

@@ -4,7 +4,7 @@ device: scribe
 section: calibre
 type: overview
 summary: How Calibre connects to the Scribe, which format to send, and how PDFs are handled on the large screen.
-lastUpdated: 2026-11-22
+lastUpdated: 2026-12-02
 order: 0
 software: Calibre
 softwareVersion: "7.21"
@@ -31,4 +31,4 @@ box, and can also send books to your Kindle email address.
 
 ## Start here
 
-- **[Send books to the Kindle Scribe with Calibre](/devices/kindle/scribe/calibre/send-books/)**
+- **[How to send books to a Kindle with Calibre](/guides/calibre-kindle/)**

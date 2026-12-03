@@ -4,7 +4,7 @@ device: colorsoft
 section: calibre
 type: overview
 summary: How Calibre connects to the Colorsoft, which format to send, how colour images survive, and where comics fit in.
-lastUpdated: 2026-11-22
+lastUpdated: 2026-12-02
 order: 0
 software: Calibre
 ---
@@ -34,4 +34,4 @@ the box, and it can also send books wirelessly to your Kindle email address.
 
 ## Start here
 
-- **[Send books to the Kindle Colorsoft with Calibre](/devices/kindle/colorsoft/calibre/send-books/)**
+- **[How to send books to a Kindle with Calibre](/guides/calibre-kindle/)**

@@ -48,7 +48,7 @@ a method that names it, so treat KOReader on it as not available for now.
 
 People who want KOReader's typography and format support badly enough to manage
 firmware carefully. If you mostly read Amazon purchases and the odd EPUB,
-[Send to Kindle](/devices/kindle/paperwhite/guides/send-to-kindle/) and the
+[Send to Kindle](/guides/send-to-kindle/) and the
 stock reader are the calmer choice.
 
 ## Start here

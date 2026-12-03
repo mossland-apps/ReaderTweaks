@@ -112,8 +112,8 @@ recovery: >-
 related:
   - text: "Kindle Colorsoft won't connect to Wi-Fi"
     href: /devices/kindle/colorsoft/troubleshooting/wifi-wont-connect/
-  - text: "Get your own books onto the Kindle Colorsoft"
-    href: /devices/kindle/colorsoft/guides/send-to-kindle/
+  - text: "Send to Kindle: get your own books onto any Kindle"
+    href: /guides/send-to-kindle/
 ---
 
 If the decision tree does not point you somewhere, start with Fix 1 — a sync

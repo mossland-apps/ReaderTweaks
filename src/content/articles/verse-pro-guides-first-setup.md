@@ -6,7 +6,7 @@ section: guides
 type: guide
 order: 1
 summary: Take a new Verse Pro from the box to a working reader, including the PocketBook account, the optional Adobe ID for DRM library books, and the physical buttons.
-lastUpdated: 2026-08-28
+lastUpdated: 2026-12-02
 datePublished: 2026-08-28
 difficulty: Easy
 estimatedTime: 15 minutes
@@ -24,8 +24,8 @@ searchTerms:
   - skip account
   - verse pro buttons
 related:
-  - text: "Get books onto the PocketBook Verse Pro"
-    href: /devices/pocketbook/pocketbook-verse-pro/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
   - text: "Remap the page-turn buttons on the PocketBook Verse Pro"
     href: /devices/pocketbook/pocketbook-verse-pro/customization/key-mapping/
 steps:

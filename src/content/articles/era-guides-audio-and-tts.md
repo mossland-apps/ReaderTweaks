@@ -6,7 +6,7 @@ section: guides
 type: guide
 order: 3
 summary: The Era can read ebooks aloud with text-to-speech and play your own MP3 and M4B audiobook files — through its built-in speaker or over Bluetooth. Here is how to set up each.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 datePublished: 2026-09-01
 difficulty: Easy
 estimatedTime: 15 minutes
@@ -29,8 +29,8 @@ searchTerms:
 related:
   - text: "Set up a new PocketBook Era"
     href: /devices/pocketbook/pocketbook-era/guides/first-setup/
-  - text: "Get books onto the PocketBook Era"
-    href: /devices/pocketbook/pocketbook-era/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
 steps:
   - instruction: Know what the Era can do that most readers cannot
     detail: >-

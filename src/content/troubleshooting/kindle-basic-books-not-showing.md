@@ -107,8 +107,8 @@ recovery: >-
 related:
   - text: "The basic Kindle won't connect to Wi-Fi"
     href: /devices/kindle/kindle-basic/troubleshooting/wifi-wont-connect/
-  - text: "Get your own EPUB books onto the basic Kindle"
-    href: /devices/kindle/kindle-basic/guides/send-to-kindle/
+  - text: "Send to Kindle: get your own books onto any Kindle"
+    href: /guides/send-to-kindle/
 ---
 
 If the decision tree does not point you somewhere, start with Fix 1 — a sync plus

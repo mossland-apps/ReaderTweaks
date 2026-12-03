@@ -2,13 +2,30 @@
 title: "How to update your Kobo's software, and whether to take the 6.0 beta"
 summary: "Update a Kobo over Wi-Fi or by USB, check which version you are on, and know what an update does to KOReader and other mods. Plus what Kobo's optional 6.0 beta changes, and why many tinkerers should skip it for now."
 category: software
-lastUpdated: 2026-11-23
+lastUpdated: 2026-12-02
 order: 6
 relatedDevices:
   - libra-colour
   - clara-bw
   - sage
+faq:
+  - q: "How do I check my Kobo's software version?"
+    a: "Go to Home, then More, then Settings, then Device information. The number next to Software version is your firmware."
+  - q: "How do I update my Kobo?"
+    a: "Charge it fully, then sync: tap the Sync icon on the Home screen and choose Sync now. You can also go to More, Settings, Device information, then Check for updates."
+  - q: "Is the Kobo 6.0 update mandatory?"
+    a: "No. Kobo describes 6.0 as an optional beta for the Libra Colour, Clara Colour and Clara BW, offered with Skip and Download buttons."
+  - q: "Can I go back from Kobo 6.0 to the old software?"
+    a: "Kobo warns against it: rolling back deletes data stored only on the device, including sideloaded books, annotations, highlights and reading stats."
+  - q: "Does KOReader work on Kobo 6.0?"
+    a: "It runs, but users have reported problems such as the battery showing 0% and the device never going to sleep. NickelMenu and the KoboPatch Web UI do not support 6.0 yet."
+  - q: "Why did the KOReader icon disappear after a Kobo update?"
+    a: "An official Kobo update switches off KFMon, the launcher behind the icon. Copy the KOReader package across again to bring it back; your KOReader settings are kept."
 ---
+
+**The short answer:** charge the Kobo fully, then sync it over Wi-Fi; if an
+update is available it asks to install it. Kobo also publishes a manual USB
+method. If you use KOReader or other mods, skip the optional 6.0 beta for now.
 
 Kobo calls its system software "firmware" or "eReader software". Updates bring
 fixes and features, and most of the time you should take them. The exceptions are

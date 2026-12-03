@@ -59,7 +59,57 @@ export function articleJsonLd(input: ArticleLdInput) {
     mainEntityOfPage: canonical(input.path),
     dateModified: input.lastUpdated.toISOString(),
     datePublished: (input.datePublished ?? input.lastUpdated).toISOString(),
-    author: { '@type': 'Organization', name: SITE.name, url: `${SITE.url}/` },
-    publisher: { '@type': 'Organization', name: SITE.name, url: `${SITE.url}/` },
+    author: orgRef(),
+    publisher: orgRef(),
+  };
+}
+
+/** Stable schema.org @id for the publisher, referenced by every article node. */
+export const ORG_ID = `${SITE.url}/#organization`;
+
+/** Short reference to the publisher: the @id plus name/url for parsers that do not follow @id. */
+export function orgRef() {
+  return { '@type': 'Organization', '@id': ORG_ID, name: SITE.name, url: `${SITE.url}/` };
+}
+
+/** The site's publisher, described in full on the homepage and referenced elsewhere by @id. */
+export function organizationJsonLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': ORG_ID,
+    name: SITE.name,
+    url: `${SITE.url}/`,
+    description: SITE.description,
+    email: 'hello@readertweaks.com',
+    logo: `${SITE.url}/favicon.svg`,
+  };
+}
+
+export interface FaqItem {
+  q: string;
+  a: string;
+}
+
+/** Plain text for structured data: drop markdown link syntax and emphasis markers. */
+export function plainText(md: string): string {
+  return md
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/[*_`]+/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/** schema.org FAQPage for a page's "Common questions" block, or null when there are none. */
+export function faqJsonLd(items: FaqItem[] | undefined) {
+  if (!items || items.length === 0) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map((it) => ({
+      '@type': 'Question',
+      name: plainText(it.q),
+      acceptedAnswer: { '@type': 'Answer', text: plainText(it.a) },
+    })),
   };
 }

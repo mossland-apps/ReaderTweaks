@@ -4,7 +4,7 @@ device: colorsoft
 section: guides
 type: overview
 summary: The general how-to articles for the Colorsoft — first-time setup, getting your own books on, and getting the most from the colour screen — separate from the Calibre and KOReader sections.
-lastUpdated: 2026-11-22
+lastUpdated: 2026-12-02
 order: 0
 ---
 
@@ -20,7 +20,7 @@ reading app and its trade-offs.
 
 - **[Set up a new Kindle Colorsoft](/devices/kindle/colorsoft/guides/first-setup/)**
   — registration, Wi-Fi, the light settings and the colour options.
-- **[Get your own books onto the Kindle Colorsoft](/devices/kindle/colorsoft/guides/send-to-kindle/)**
-  — the Send to Kindle service by email, app and browser.
+- **[Send to Kindle: get your own books onto any Kindle](/guides/send-to-kindle/)**
+  — the app, browser and email methods, which work the same on every Kindle.
 - **[Get the most from the Colorsoft's colour screen](/devices/kindle/colorsoft/guides/colour-screen/)**
   — covers, highlights, comics and PDFs, and what to expect.

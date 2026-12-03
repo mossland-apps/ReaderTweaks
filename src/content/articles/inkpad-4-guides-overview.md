@@ -4,7 +4,7 @@ device: pocketbook-inkpad-4
 section: guides
 type: overview
 summary: The general how-to articles for the InkPad 4 — first-time setup, loading books in almost any format, reading PDFs and documents on the big screen, and its audio features.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 order: 0
 ---
 
@@ -23,7 +23,7 @@ covers fonts, remapping the buttons and the sleep screen.
 
 - **[Set up a new PocketBook InkPad 4](/devices/pocketbook/pocketbook-inkpad-4/guides/first-setup/)**
   — accounts, Wi-Fi, and the Adobe ID for library books.
-- **[Get books onto the PocketBook InkPad 4](/devices/pocketbook/pocketbook-inkpad-4/guides/get-books-on/)**
+- **[How to get books onto a PocketBook](/guides/pocketbook-get-books-on/)**
   — USB, the Send-to-PocketBook email service, and cloud sync.
 - **[Read PDFs and documents on the PocketBook InkPad 4](/devices/pocketbook/pocketbook-inkpad-4/guides/pdfs-and-documents/)**
   — zoom, crop, reflow and the settings that make a PDF readable.

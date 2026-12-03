@@ -49,7 +49,7 @@ method that names it, so treat KOReader on it as not available for now.
 The entry Kindle is the cheapest device Amazon sells, so there is less to lose,
 which is why some people practise on it. If you mostly read Amazon purchases and
 the odd EPUB,
-[Send to Kindle](/devices/kindle/kindle-basic/guides/send-to-kindle/) and the
+[Send to Kindle](/guides/send-to-kindle/) and the
 stock reader are the simpler choice.
 
 ## Start here

@@ -6,7 +6,7 @@ section: calibre
 type: guide
 order: 1
 summary: Add EPUB books to Calibre and copy them to the Verse Pro over USB. No conversion is needed, and wireless sending is available through the email plugin.
-lastUpdated: 2026-08-28
+lastUpdated: 2026-12-02
 datePublished: 2026-08-28
 software: Calibre
 softwareVersion: "7.21"
@@ -22,8 +22,8 @@ prerequisites:
   - text: "Calibre and the PocketBook Verse Pro — formats and when it helps"
     href: /devices/pocketbook/pocketbook-verse-pro/calibre/
 related:
-  - text: "Get books onto the PocketBook Verse Pro"
-    href: /devices/pocketbook/pocketbook-verse-pro/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
   - text: "Calibre basics: managing your own ebook library"
     href: /guides/calibre-basics/
 searchTerms:

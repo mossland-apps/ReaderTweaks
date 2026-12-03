@@ -6,7 +6,7 @@ section: guides
 type: guide
 order: 3
 summary: The Verse Pro can read ebooks aloud with text-to-speech and play your own MP3 and M4B audiobook files — both over Bluetooth. Here is how to set up each.
-lastUpdated: 2026-08-28
+lastUpdated: 2026-12-02
 datePublished: 2026-08-28
 difficulty: Easy
 estimatedTime: 15 minutes
@@ -28,8 +28,8 @@ searchTerms:
 related:
   - text: "Set up a new PocketBook Verse Pro"
     href: /devices/pocketbook/pocketbook-verse-pro/guides/first-setup/
-  - text: "Get books onto the PocketBook Verse Pro"
-    href: /devices/pocketbook/pocketbook-verse-pro/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
 steps:
   - instruction: Know what the Verse Pro can do that most readers cannot
     detail: >-

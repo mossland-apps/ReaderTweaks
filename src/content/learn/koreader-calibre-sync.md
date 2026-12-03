@@ -2,9 +2,19 @@
 title: "KOReader and Calibre: wireless books, and syncing highlights back"
 summary: "Two different jobs go under 'KOReader Calibre sync'. One is getting books onto the device over Wi-Fi. The other is pulling your KOReader highlights and progress back into Calibre. Here is how to do each."
 category: koreader
-lastUpdated: 2026-09-02
+lastUpdated: 2026-12-02
 order: 19
+faq:
+  - q: "Can KOReader connect to Calibre wirelessly?"
+    a: "Yes. KOReader has built-in Calibre support: start Calibre's wireless device connection, then use KOReader's Calibre menu to browse and download books."
+  - q: "How do I get KOReader highlights into Calibre?"
+    a: "Use the third-party KOReader plugin for Calibre, over USB. It copies highlights, reading percentage and last-read date into custom columns, one way, each time you run it."
 ---
+
+**The short answer:** KOReader can download books from your Calibre library
+over Wi-Fi using its built-in Calibre connection, and a separate third-party
+Calibre plugin can copy your KOReader highlights and progress back into
+Calibre over USB.
 
 People search for "KOReader Calibre sync" meaning one of two things. They are
 unrelated, so decide which you want.

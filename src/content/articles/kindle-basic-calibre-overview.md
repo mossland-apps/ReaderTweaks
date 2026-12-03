@@ -4,7 +4,7 @@ device: kindle-basic
 section: calibre
 type: overview
 summary: How Calibre connects to the entry Kindle, which format to send, and when the KFX plugin is worth adding.
-lastUpdated: 2026-08-30
+lastUpdated: 2026-12-02
 order: 0
 software: Calibre
 softwareVersion: "7.21"
@@ -29,4 +29,4 @@ of the box, and can also send books to your Kindle email address.
 
 ## Start here
 
-- **[Send books to the basic Kindle with Calibre](/devices/kindle/kindle-basic/calibre/send-books/)**
+- **[How to send books to a Kindle with Calibre](/guides/calibre-kindle/)**

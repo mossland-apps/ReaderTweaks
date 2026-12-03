@@ -4,7 +4,7 @@ device: pocketbook-inkpad-color-3
 section: guides
 type: overview
 summary: The general how-to articles for the InkPad Color 3 — first-time setup, loading books, getting the most from the colour screen for comics and magazines, and its audio features.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 order: 0
 ---
 
@@ -24,7 +24,7 @@ covers fonts, remapping the buttons and the sleep screen.
 
 - **[Set up a new PocketBook InkPad Color 3](/devices/pocketbook/pocketbook-inkpad-color-3/guides/first-setup/)**
   — accounts, Wi-Fi, and the Adobe ID for library books.
-- **[Get books onto the PocketBook InkPad Color 3](/devices/pocketbook/pocketbook-inkpad-color-3/guides/get-books-on/)**
+- **[How to get books onto a PocketBook](/guides/pocketbook-get-books-on/)**
   — USB, the Send-to-PocketBook email service, and cloud sync.
 - **[Get the best from the colour screen on the PocketBook InkPad Color 3](/devices/pocketbook/pocketbook-inkpad-color-3/guides/colour-and-comics/)**
   — what Kaleido 3 can and cannot do, and the settings for comics and magazines.

@@ -2,20 +2,36 @@
 title: "Installing KOReader on a Kindle in 2026: the KPM method"
 summary: "The Kindle route changed in 2026. Jailbreaks now run in the Kindle's own browser, and KOReader installs through Kindle Package Manager (KPM) instead of KUAL. Here is the current shape of it."
 category: koreader
-lastUpdated: 2026-11-22
+lastUpdated: 2026-12-02
 order: 11
 relatedDevices:
   - paperwhite
   - kindle-basic
   - colorsoft
   - scribe
+faq:
+  - q: "Which Kindles can be jailbroken in 2026?"
+    a: "The Véra jailbreak (August 2026) covers firmware 5.17.1 to 5.19.6 on the 2022 and 2024 basic Kindles, the Paperwhite 5 and 6, the earlier Colorsoft models (from 5.18.1) and the 2022 and 2024 Kindle Scribes."
+  - q: "Can the October 2026 Kindles be jailbroken?"
+    a: "At the time of writing we have not found a public jailbreak that names the redesigned 2026 basic Kindle, Paperwhite or Colorsoft."
+  - q: "Is there a jailbreak for Kindle firmware 5.20?"
+    a: "At the time of writing we have not found a public jailbreak confirmed for the 5.20 series, which Amazon released in late 2026 for Kindles from 2024 onward."
+  - q: "What is KPM on a Kindle?"
+    a: "Kindle Package Manager, a package tool bundled with current jailbreaks. On a jailbroken Kindle you install KOReader by typing \";kpm update\" and then \";kpm install koreader\" into the search bar."
+  - q: "Do I still need KUAL to install KOReader?"
+    a: "Not on current Kindles. KUAL and manual file copying are deprecated for this from firmware 5.19.4 onward, and survive only for old non-touch models."
+  - q: "Will a Kindle update remove KOReader?"
+    a: "Yes. An update removes the jailbreak, KPM and the KOReader launcher. Block over-the-air updates as part of the jailbreak, and keep the Kindle in Airplane Mode between deliberate syncs."
 ---
 
-If you are following an older guide that tells you to jailbreak from a computer,
-copy `koreader-kindle-2024.11.zip` to the drive, and run **MRPI** from **KUAL**,
-you are reading instructions that the Kindle community has moved on from. That
-method still works on a handful of old models, but for any current Kindle the
-process in 2026 is different — and simpler.
+**The short answer:** on a current Kindle you jailbreak it from its own web
+browser — the Véra jailbreak covers firmware 5.17.1 to 5.19.6 on most 2022 and
+2024 Kindles — and then install KOReader by typing two Kindle Package Manager
+(KPM) commands into the search bar. No computer is needed.
+
+If an older guide tells you to jailbreak from a computer, copy a KOReader zip to
+the drive and run **MRPI** from **KUAL**, it is out of date for any current
+Kindle. That method now survives only on a handful of old models.
 
 ## What changed
 

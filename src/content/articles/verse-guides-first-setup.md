@@ -6,7 +6,7 @@ section: guides
 type: guide
 order: 1
 summary: Take a new Verse from the box to a working reader, including the optional PocketBook account, the Adobe ID for DRM library books, the microSD slot and the physical buttons.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 datePublished: 2026-09-01
 difficulty: Easy
 estimatedTime: 15 minutes
@@ -26,8 +26,8 @@ searchTerms:
   - verse buttons
   - microsd
 related:
-  - text: "Get books onto the PocketBook Verse"
-    href: /devices/pocketbook/pocketbook-verse/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
   - text: "Remap the page-turn buttons on the PocketBook Verse"
     href: /devices/pocketbook/pocketbook-verse/customization/key-mapping/
 steps:

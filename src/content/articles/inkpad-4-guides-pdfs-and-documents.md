@@ -6,7 +6,7 @@ section: guides
 type: guide
 order: 3
 summary: The 7.8-inch screen is the reason to buy an InkPad 4 for PDFs. Here is how to use crop, zoom lock, reflow and contrast so a document is actually readable.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-02
 datePublished: 2026-09-01
 software: PocketBook firmware
 difficulty: Moderate
@@ -26,8 +26,8 @@ searchTerms:
   - textbook e-reader
   - zoom lock
 related:
-  - text: "Get books onto the PocketBook InkPad 4"
-    href: /devices/pocketbook/pocketbook-inkpad-4/guides/get-books-on/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
   - text: "PDFs are slow or cramped on the PocketBook InkPad 4"
     href: /devices/pocketbook/pocketbook-inkpad-4/troubleshooting/pdf-slow-or-cramped/
 steps:
