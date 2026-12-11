@@ -4,7 +4,7 @@ device: pocketbook-verse
 section: comparisons
 type: overview
 summary: Where the entry PocketBook Verse sits against its own Verse Pro sibling, the Kobo Clara BW and the basic Kindle, and which one to pick.
-lastUpdated: 2026-09-01
+lastUpdated: 2026-12-10
 order: 0
 compareWith:
   - pocketbook-verse-pro
@@ -22,7 +22,8 @@ sharper 300-ppi screen.
   want any of those, pay the difference for the Pro; if you only read text and
   keep the device at home, the Verse does the same core job for less.
 - **Kobo Clara BW.** The same 6-inch size and price bracket, but no buttons, no
-  microSD, no waterproofing, and a closed format list — though Kobo's store and
+  microSD and a closed format list (it is waterproof, which the Verse is not; a
+  Clara Colour version adds a colour screen) — though Kobo's store and
   software are more polished, and library books work through the built-in
   OverDrive integration rather than a manual Adobe step. Choose the Clara BW for
   the smoother store; choose the Verse for buttons, a card slot and format

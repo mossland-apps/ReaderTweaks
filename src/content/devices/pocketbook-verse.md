@@ -42,7 +42,7 @@ specs:
     - TXT
     - HTML
   weight: 186 g
-  dimensions: 156.5 x 108 x 8 mm
+  dimensions: 108 x 156 x 7.6 mm
 ---
 
 The Verse is the plain version of PocketBook's 6-inch reader. It keeps the parts

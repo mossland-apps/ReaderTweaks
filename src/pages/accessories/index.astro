@@ -1,17 +1,54 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import AccessoryList from '../../components/AccessoryList.astro';
 import AffiliateNote from '../../components/AffiliateNote.astro';
-import { loadAccessories, loadDevices } from '../../lib/content';
+import { loadAccessories, loadBrands, loadDevices } from '../../lib/content';
+import { amazonSearch, withAmazonTag } from '../../lib/affiliate';
+import { deviceHref, sectionHref } from '../../lib/devices';
+import { externalLinkAttrs } from '../../lib/links';
 import { breadcrumbJsonLd } from '../../lib/seo';
+import type { Accessory } from '../../lib/types';
 
 const accessories = await loadAccessories();
 const devices = await loadDevices();
+const brands = (await loadBrands()).sort((a, b) => a.order - b.order);
+
+const buyLink = (a: Accessory) =>
+  a.affiliateUrl ? withAmazonTag(a.affiliateUrl) : amazonSearch(a.name);
+
+const categoryLabel: Record<string, string> = {
+  case: 'Case',
+  stylus: 'Stylus',
+  'reading-light': 'Reading light',
+  'screen-protector': 'Screen protector',
+  stand: 'Stand',
+  charger: 'Cable',
+  other: 'Audio & storage',
+};
+const categoryOrder = Object.keys(categoryLabel);
+const byCategory = (a: Accessory, b: Accessory) =>
+  categoryOrder.indexOf(a.category) - categoryOrder.indexOf(b.category) || a.name.localeCompare(b.name);
+
+const universal = accessories.filter((a) => a.devices.length === 0).sort(byCategory);
+
+const brandGroups = brands
+  .map((brand) => ({
+    brand,
+    devices: devices
+      .filter((d) => d.brand === brand.slug)
+      .sort((a, b) => a.order - b.order)
+      .map((device) => ({
+        device,
+        items: accessories.filter((a) => a.devices.includes(device.slug)).sort(byCategory),
+      })),
+  }))
+  .filter((g) => g.devices.length > 0);
+
+const totalPicks = accessories.length;
 ---
 
 <BaseLayout
   title="Accessories"
-  description="Cases, styluses, reading lights and other e-reader accessories worth owning, with notes on fit per device."
+  description="Cases, screen protectors, styluses, reading lights and other e-reader accessories worth owning, grouped by device, with notes on fit."
   path="/accessories/"
   activeNav="accessories"
   jsonLd={breadcrumbJsonLd([
@@ -21,22 +58,296 @@ const devices = await loadDevices();
 >
   <section class="section">
     <div class="wrap">
-      <div class="section-head">
+      <header class="acc-head">
         <p class="eyebrow">Accessories</p>
         <h1>Accessories worth owning</h1>
         <p class="lede">
-          Short, opinionated picks. Device-specific accessories also appear on
-          each device's own Accessories tab.
+          Short, opinionated picks for every reader we cover — the universal extras
+          first, then the cases, screen protectors and pens cut for each device.
         </p>
         <AffiliateNote />
+      </header>
+
+      <nav class="acc-jump" aria-label="Jump to a brand">
+        <a href="#universal">Universal picks</a>
+        {brandGroups.map((g) => <a href={`#brand-${g.brand.slug}`}>{g.brand.name}</a>)}
+      </nav>
+
+      <section id="universal" class="acc-block">
+        <div class="acc-block__head">
+          <h2>Universal picks</h2>
+          <p>Fit any e-reader, whatever the brand.</p>
+        </div>
+        <ul class="acc-grid">
+          {universal.map((a) => (
+            <li class="acc-card">
+              <p class="acc-card__type">{categoryLabel[a.category]}</p>
+              <h3>{a.name}</h3>
+              <p class="acc-card__blurb">{a.blurb}</p>
+              <div class="acc-card__foot">
+                {a.priceBand && <span class="acc-card__price" title="Price band">{a.priceBand}</span>}
+                <a href={buyLink(a)} {...externalLinkAttrs(buyLink(a), { rel: 'sponsored', class: 'btn btn--ghost btn--small' })}>
+                  Find on Amazon
+                </a>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <div class="acc-toggle">
+        <button type="button" class="acc-toggle__btn" data-acc-toggle="open">Expand all</button>
+        <button type="button" class="acc-toggle__btn" data-acc-toggle="close">Collapse all</button>
       </div>
 
-      <AccessoryList accessories={accessories} devices={devices} showDisclosure={false} />
+      {brandGroups.map((g) => (
+        <section id={`brand-${g.brand.slug}`} class="acc-block">
+          <div class="acc-block__head">
+            <h2>{g.brand.name}</h2>
+            <p>{g.devices.length} {g.devices.length === 1 ? 'device' : 'devices'}</p>
+          </div>
+
+          {g.devices.map(({ device, items }) => (
+            <details class="acc-dev" id={`acc-${device.slug}`}>
+              <summary>
+                <span class="acc-dev__name">{device.name}</span>
+                <span class="acc-dev__count">{items.length} {items.length === 1 ? 'pick' : 'picks'}</span>
+                <span class="acc-dev__chev" aria-hidden="true"></span>
+              </summary>
+
+              <div class="acc-dev__body">
+                <p class="acc-dev__links">
+                  <a href={deviceHref(device)}>{device.shortName} guides</a>
+                  <span aria-hidden="true">·</span>
+                  <a href={sectionHref(device, 'accessories')}>{device.shortName} accessories page</a>
+                </p>
+
+                {items.length > 0 ? (
+                  <ul class="acc-rows">
+                    {items.map((a) => (
+                      <li class="acc-row">
+                        <div class="acc-row__text">
+                          <p class="acc-row__type">{categoryLabel[a.category]}{a.maker ? ` · ${a.maker}` : ''}</p>
+                          <h3>{a.name}</h3>
+                          <p class="acc-row__blurb">{a.blurb}</p>
+                        </div>
+                        <div class="acc-row__buy">
+                          {a.priceBand && <span class="acc-card__price" title="Price band">{a.priceBand}</span>}
+                          <a href={buyLink(a)} {...externalLinkAttrs(buyLink(a), { rel: 'sponsored', class: 'btn btn--ghost btn--small' })}>
+                            Find on Amazon
+                          </a>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p class="acc-dev__empty">No device-specific picks yet — the universal picks above all fit.</p>
+                )}
+              </div>
+            </details>
+          ))}
+        </section>
+      ))}
+
+      <p class="acc-foot">
+        {totalPicks} picks in all. Price bands are a rough guide ($ under about $20, $$ up to about
+        $80, $$$ above) — check the current price on Amazon before you buy.
+      </p>
     </div>
   </section>
 </BaseLayout>
 
+<script>
+  // Expand / collapse every device panel at once.
+  document.querySelectorAll<HTMLButtonElement>('[data-acc-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const open = btn.dataset.accToggle === 'open';
+      document.querySelectorAll<HTMLDetailsElement>('details.acc-dev').forEach((d) => {
+        d.open = open;
+      });
+    });
+  });
+  // Open the panel a link points at (e.g. /accessories/#acc-clara-bw).
+  const target = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+  if (target instanceof HTMLDetailsElement) {
+    target.open = true;
+    target.scrollIntoView({ block: 'start' });
+  }
+</script>
+
 <style>
-  .section-head { margin-bottom: 2.5rem; max-width: 58ch; }
-  .section-head h1 { font-size: var(--step-3); }
+  .acc-head { max-width: 60ch; margin-bottom: 1.75rem; }
+  .acc-head h1 { font-size: var(--step-3); }
+
+  .acc-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.9rem 0;
+    margin-bottom: 1rem;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+  }
+  .acc-jump a {
+    padding: 0.35rem 0.8rem;
+    border: 1px solid var(--rule-strong);
+    border-radius: 999px;
+    color: var(--ink-soft);
+    text-decoration: none;
+    background: var(--card);
+  }
+  .acc-jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+  .acc-block { margin-top: 2.5rem; scroll-margin-top: 1.5rem; }
+  .acc-block__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+  .acc-block__head h2 { font-size: var(--step-2); margin: 0; }
+  .acc-block__head p {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    color: var(--ink-faint);
+  }
+
+  .acc-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+  .acc-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1.1rem 1.15rem;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .acc-card h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+  .acc-card__type, .acc-row__type {
+    margin: 0 0 0.35rem;
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .acc-card__blurb, .acc-row__blurb { margin: 0; font-size: 0.92rem; color: var(--ink-soft); line-height: 1.55; }
+  .acc-card__foot {
+    margin-top: auto;
+    padding-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+  .acc-card__price {
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--ink-faint);
+  }
+  .btn--small { padding: 0.45rem 0.85rem; font-size: 0.85rem; }
+
+  .acc-toggle { display: flex; justify-content: flex-end; gap: 0.5rem; margin-top: 2.5rem; }
+  .acc-toggle__btn {
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--rule-strong);
+    border-radius: var(--radius);
+    background: transparent;
+    color: var(--ink-soft);
+    cursor: pointer;
+  }
+  .acc-toggle__btn:hover { border-color: var(--accent); color: var(--accent); }
+  .acc-toggle + .acc-block { margin-top: 0.75rem; }
+
+  .acc-dev {
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    background: var(--card);
+    margin-bottom: 0.6rem;
+    scroll-margin-top: 1.5rem;
+  }
+  .acc-dev summary {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.95rem 1.15rem;
+    cursor: pointer;
+    list-style: none;
+  }
+  .acc-dev summary::-webkit-details-marker { display: none; }
+  .acc-dev summary:hover .acc-dev__name { color: var(--accent); }
+  .acc-dev summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .acc-dev__name { font-weight: 600; font-size: 1.02rem; color: var(--ink); }
+  .acc-dev__count {
+    margin-left: auto;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    color: var(--ink-faint);
+  }
+  .acc-dev__chev {
+    width: 0.55rem;
+    height: 0.55rem;
+    border-right: 2px solid var(--ink-faint);
+    border-bottom: 2px solid var(--ink-faint);
+    transform: rotate(45deg) translateY(-2px);
+    transition: transform 0.15s ease;
+    flex: none;
+  }
+  .acc-dev[open] .acc-dev__chev { transform: rotate(-135deg) translateY(-2px); }
+  .acc-dev[open] summary { border-bottom: 1px solid var(--rule); }
+
+  .acc-dev__body { padding: 0.9rem 1.15rem 1.1rem; }
+  .acc-dev__links {
+    margin: 0 0 0.9rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    color: var(--ink-faint);
+  }
+  .acc-dev__links a { color: var(--accent); }
+  .acc-dev__empty { margin: 0; font-size: 0.92rem; color: var(--ink-soft); }
+
+  .acc-rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+  .acc-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    background: var(--bg);
+  }
+  .acc-row h3 { font-size: 1rem; margin: 0 0 0.3rem; }
+  .acc-row__buy { display: flex; align-items: center; gap: 0.75rem; flex: none; }
+
+  .acc-foot {
+    margin-top: 2.5rem;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    color: var(--ink-faint);
+  }
+
+  @media (max-width: 640px) {
+    .acc-row { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+    .acc-block__head { flex-direction: column; gap: 0.25rem; }
+    .acc-toggle { justify-content: flex-start; }
+  }
 </style>

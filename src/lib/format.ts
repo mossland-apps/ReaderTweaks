@@ -28,7 +28,9 @@ export function specRows(device: Device): SpecRow[] {
     s.screenSize ? { label: 'Screen size', value: s.screenSize } : null,
     s.resolution ? { label: 'Resolution', value: s.resolution } : null,
     s.ppi ? { label: 'Pixel density', value: s.ppi } : null,
-    s.color !== undefined ? { label: 'Colour screen', value: yesNo(s.color) } : null,
+    s.color !== undefined
+      ? { label: 'Colour screen', value: typeof s.color === 'string' ? s.color : yesNo(s.color) }
+      : null,
     s.frontlight !== undefined ? { label: 'Front light', value: yesNo(s.frontlight) } : null,
     s.warmLight !== undefined ? { label: 'Warm light', value: yesNo(s.warmLight) } : null,
     s.storage ? { label: 'Storage', value: s.storage } : null,

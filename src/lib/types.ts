@@ -34,7 +34,7 @@ export interface DeviceSpecs {
   screenSize?: string;
   resolution?: string;
   ppi?: string;
-  color?: boolean;
+  color?: boolean | string; // string = a note for a hub covering colour and B&W models
   frontlight?: boolean;
   warmLight?: boolean;
   storage?: string;
@@ -62,6 +62,7 @@ export interface Device {
   koreaderSupport?: KoreaderSupport;
   illustration?: string;
   amazonUrl?: string; // Associates product link; unset = not sold on Amazon
+  amazonLinks?: { name: string; url: string }[]; // one button per model, for multi-model hubs
 }
 
 export type ArticleType = 'overview' | 'guide' | 'fix' | 'list';

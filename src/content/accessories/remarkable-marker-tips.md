@@ -1,19 +1,22 @@
 ---
-name: Replacement Marker tips for the reMarkable (current Marker)
-category: other
+name: "reMarkable Marker for Paper Pro, Paper Pro Move and Paper Pure"
+category: stylus
 devices:
   - remarkable-paper-pro
   - remarkable-paper-pro-move
   - remarkable-paper-pure
-maker: reMarkable
+maker: "reMarkable"
+affiliateUrl: 'https://www.amazon.com/reMarkable-Responsive-precise-paper-like-replacement/dp/B0DM6LJC36?th=1&linkCode=ll2&tag=rainpuddle-20&linkId=400bbfeffa2f34cd66b85c4891fa34f5&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl'
 vendor: amazon
-priceBand: $
-blurb: A pack of spare nibs for the current-generation reMarkable Marker and Marker Plus (Paper Pro, Paper Pro Move, Paper Pure). Tips wear down and start to skip. The reMarkable 2's Marker uses a different tip.
-lastUpdated: 2026-09-01
+priceBand: "$$"
+blurb: "reMarkable's own replacement Marker for the Paper Pro, Paper Pro Move and Paper Pure. Each Marker comes with six spare carbon-filled tips — the practical way to get genuine tips on Amazon."
+lastUpdated: 2026-12-10
 ---
 
-Not optional in the long run. A tip lasts a few weeks to a few months depending
-on how hard and how much you write, and less with a textured screen protector.
-reMarkable's own tips and well-reviewed third-party packs both work; the packs
-include a puller ring. The Paper Pro, Paper Pro Move and Paper Pure all use the
-same current-generation tip — the reMarkable 2's older Marker takes its own.
+Marker tips wear out — reMarkable estimates two to four months of daily use per
+tip — and reMarkable says only its own tips work with these Markers. Its official
+tip packs are sold on reMarkable's own website rather than Amazon, and off-brand
+packs on Amazon get reviews saying they do not work with the Paper Pro. A
+replacement Marker is the dependable option on Amazon: it includes six spare
+tips, and it is a ready spare if the original is lost. Markers made for the
+reMarkable 2 are not compatible with this generation.

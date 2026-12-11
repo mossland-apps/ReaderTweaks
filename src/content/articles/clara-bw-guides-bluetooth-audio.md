@@ -1,18 +1,18 @@
 ---
-title: Play audiobooks on the Kobo Clara BW over Bluetooth
+title: Play audiobooks on the Kobo Clara Colour or Clara BW over Bluetooth
 pageSlug: bluetooth-audio
 device: clara-bw
 section: guides
 type: guide
 order: 3
-summary: The Clara BW has no speaker or headphone jack, so audiobooks play only through Bluetooth. Here is how to pair headphones or a speaker and what audio the device can play.
-lastUpdated: 2026-08-27
+summary: The Clara Colour and Clara BW have no speaker or headphone jack, so audiobooks play only through Bluetooth. Here is how to pair headphones or a speaker and what audio the device can play.
+lastUpdated: 2026-12-10
 datePublished: 2026-08-27
 difficulty: Easy
 estimatedTime: 10 minutes
 lastTested: 2026-08-25
 whatYouNeed:
-  - Kobo Clara BW
+  - Kobo Clara Colour or Clara BW
   - Bluetooth headphones, earbuds or a speaker
   - A Kobo account, for Kobo audiobooks
 searchTerms:
@@ -21,28 +21,28 @@ searchTerms:
   - pair headphones
   - kobo audiobook
   - no headphone jack
-  - libby audiobook
   - connect speaker
 related:
-  - text: "Set up a new Kobo Clara BW"
+  - text: "Set up a new Kobo Clara Colour / BW"
     href: /devices/kobo/clara-bw/guides/first-setup/
 steps:
-  - instruction: Know what audio the Clara BW can and cannot play
+  - instruction: Know what audio the Clara can and cannot play
     detail: >-
-      The Clara BW plays Kobo audiobooks bought from the Kobo store, and
-      audiobooks borrowed through the built-in OverDrive or Libby library link.
-      It does not play your own MP3 or M4B audiobook files, and it has no
-      speaker or headphone socket, so Bluetooth is the only output.
+      Both Claras play audiobooks bought from the Kobo store. Kobo's help centre
+      says audiobooks borrowed through Libby cannot be played on Kobo eReaders —
+      the built-in library feature is for ebooks. They do not play your own MP3
+      or M4B files either, and they have no speaker or headphone socket, so
+      Bluetooth is the only output.
   - instruction: Put your headphones into pairing mode
     detail: >-
       Most earbuds enter pairing mode when you first open the case or hold a
       button until a light flashes; a speaker usually has a dedicated Bluetooth
       button. Check the accessory's own instructions. It must be discoverable,
       not just switched on.
-  - instruction: Open Bluetooth on the Clara BW
+  - instruction: Open Bluetooth on the Clara
     detail: >-
       On the home screen, open the menu, then Settings, then "Bluetooth". Turn
-      Bluetooth on if it is not already. The Clara BW scans for nearby devices.
+      Bluetooth on if it is not already. The Clara scans for nearby devices.
   - instruction: Select your headphones from the list
     detail: >-
       Tap your headphones or speaker when they appear. Pairing takes a few
@@ -60,12 +60,12 @@ steps:
   - instruction: Disconnect or switch devices
     detail: >-
       To hand the headphones back to your phone, either turn Bluetooth off on
-      the Clara BW or "Forget" the headphones under Settings, then Bluetooth.
+      the Clara or "Forget" the headphones under Settings, then Bluetooth.
       Leaving Bluetooth on uses noticeably more battery, so switch it off when
       you are only reading.
 ---
 
-Audio on the Clara BW is Bluetooth-only and Kobo-only: store or library
-audiobooks through headphones or a speaker you have paired. There is no way to
-add your own audio files. If audiobooks are a large part of how you listen, that
+Audio on the Claras is Bluetooth-only and Kobo-store-only: audiobooks you bought
+from Kobo, through headphones or a speaker you have paired. Library audiobooks
+and your own audio files do not play. If audiobooks are a large part of how you listen, that
 limitation is worth knowing before you rely on this device for them.

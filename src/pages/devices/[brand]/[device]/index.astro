@@ -23,7 +23,7 @@ import {
 import { deviceTrail } from '../../../../lib/breadcrumbs';
 import { specRows } from '../../../../lib/format';
 import { breadcrumbJsonLd } from '../../../../lib/seo';
-import { deviceShopLink } from '../../../../lib/affiliate';
+import { deviceShopLinks } from '../../../../lib/affiliate';
 import { externalLinkAttrs } from '../../../../lib/links';
 
 export async function getStaticPaths() {
@@ -45,7 +45,7 @@ const accessories = (await loadAccessories()).filter(
 const rows = specRows(device);
 const related = relatedComparisons(comparisons, device.slug);
 const trail = deviceTrail(brand, device);
-const shop = deviceShopLink(device);
+const shopLinks = deviceShopLinks(device);
 
 // Returns { count, kind } — kind picks the wording on the section card.
 function sectionInfo(slug: string): { count: number; kind: 'articles' | 'ready' } {
@@ -95,14 +95,18 @@ const koreaderLabel: Record<string, string> = {
             )}
             <span class="chip">KOReader: {koreaderLabel[device.koreaderSupport ?? 'community']}</span>
           </p>
-          {shop && (
+          {shopLinks.length > 0 && (
             <div class="hub-head__shop">
-              <a
-                href={shop.href}
-                {...externalLinkAttrs(shop.href, { rel: 'sponsored', class: 'btn' })}
-              >
-                {shop.label}
-              </a>
+              <div class="hub-head__shop-buttons">
+                {shopLinks.map((shop) => (
+                  <a
+                    href={shop.href}
+                    {...externalLinkAttrs(shop.href, { rel: 'sponsored', class: 'btn' })}
+                  >
+                    {shop.label}
+                  </a>
+                ))}
+              </div>
               <AffiliateNote />
             </div>
           )}
@@ -196,6 +200,7 @@ const koreaderLabel: Record<string, string> = {
   .hub-head h1 { font-size: var(--step-3); }
   .hub-head__meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; }
   .hub-head__shop { margin-top: 1.25rem; }
+  .hub-head__shop-buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; }
   .hub-head__shop :global(.affiliate-note) { margin-top: 0.6rem; max-width: 34rem; }
   .hub-head__illo { width: 120px; color: var(--ink); }
   .hub-head__illo :global(svg) { width: 120px; height: 120px; }

@@ -1,5 +1,5 @@
 ---
-title: The Kobo Clara BW won't turn on or is frozen
+title: The Kobo Clara Colour or Clara BW won't turn on or is frozen
 pageSlug: wont-turn-on
 device: clara-bw
 software: Kobo firmware
@@ -10,7 +10,7 @@ summary: >-
 difficulty: Easy
 estimatedTime: 30 minutes
 lastTested: 2026-08-25
-lastUpdated: 2026-08-27
+lastUpdated: 2026-12-10
 searchTerms:
   - won't turn on
   - dead
@@ -59,7 +59,7 @@ fixes:
       a little charge. Only after charging is it worth forcing a restart.
     steps:
       - >-
-        Plug the Clara BW into a wall charger with a known-good USB-C cable.
+        Plug the Clara into a wall charger with a known-good USB-C cable.
         Leave it for at least 30 minutes, ideally longer. A charging indicator
         may not appear immediately.
       - >-
@@ -126,12 +126,12 @@ recovery: >-
   30-second power hold, it is likely a hardware fault and worth contacting Kobo
   support.
 related:
-  - text: "Set up a new Kobo Clara BW"
+  - text: "Set up a new Kobo Clara Colour / BW"
     href: /devices/kobo/clara-bw/guides/first-setup/
-  - text: "KOReader won't launch on the Kobo Clara BW"
+  - text: "KOReader won't launch on the Kobo Clara Colour / BW"
     href: /devices/kobo/clara-bw/troubleshooting/koreader-wont-launch/
 ---
 
 Try the fixes in the order the decision tree points to. A long charge plus a
-30-second power-button hold revives most "dead" Clara BWs; a stuck logo or a
+30-second power-button hold revives most "dead" Claras; a stuck logo or a
 frozen page is nearly always cleared by the same 30-second hold on its own.

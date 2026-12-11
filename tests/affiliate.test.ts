@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { amazonSearch, withAmazonTag, isAmazonUrl, deviceShopLink } from '@lib/affiliate';
+import { amazonSearch, withAmazonTag, isAmazonUrl, deviceShopLink, deviceShopLinks } from '@lib/affiliate';
 
 describe('isAmazonUrl', () => {
   it('recognises amazon storefronts', () => {
@@ -70,5 +70,35 @@ describe('deviceShopLink', () => {
   });
   it('returns null for a link that is not an Amazon storefront', () => {
     expect(deviceShopLink({ name: 'Kobo Sage', amazonUrl: 'https://kobo.com/sage' })).toBeNull();
+  });
+});
+
+describe('deviceShopLinks', () => {
+  const bw = 'https://www.amazon.com/Kobo-Clara-BW/dp/B0D1KV8J76?tag=rainpuddle-20';
+  const colour = 'https://www.amazon.com/Kobo-Clara-Colour/dp/B0D1KWK8WY?tag=rainpuddle-20';
+
+  it('falls back to the single amazonUrl button', () => {
+    expect(deviceShopLinks({ name: 'Kobo Libra Colour', amazonUrl: bw })).toEqual([
+      { href: bw, label: 'Shop Kobo Libra Colour at Amazon' },
+    ]);
+  });
+  it('gives one button per named listing, in order, when amazonLinks is set', () => {
+    expect(
+      deviceShopLinks({
+        name: 'Kobo Clara Colour / BW',
+        amazonUrl: bw,
+        amazonLinks: [
+          { name: 'Kobo Clara BW', url: bw },
+          { name: 'Kobo Clara Colour', url: colour },
+        ],
+      }),
+    ).toEqual([
+      { href: bw, label: 'Shop Kobo Clara BW at Amazon' },
+      { href: colour, label: 'Shop Kobo Clara Colour at Amazon' },
+    ]);
+  });
+  it('drops listings that are not Amazon storefronts, and returns [] when none remain', () => {
+    expect(deviceShopLinks({ name: 'X', amazonLinks: [{ name: 'X', url: 'https://kobo.com/x' }] })).toEqual([]);
+    expect(deviceShopLinks({ name: 'Kobo Sage' })).toEqual([]);
   });
 });

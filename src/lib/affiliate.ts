@@ -59,3 +59,23 @@ export function deviceShopLink(device: {
   if (!href || !isAmazonUrl(href)) return null;
   return { href, label: `Shop ${device.name} at Amazon` };
 }
+
+/**
+ * All "Shop … at Amazon" buttons for a device hub. A hub that covers more than
+ * one model (for example the Clara Colour / BW) lists each model's listing in
+ * `amazonLinks`; otherwise the single `amazonUrl` is used. Links are kept
+ * exactly as supplied, and anything that is not an Amazon storefront is dropped.
+ */
+export function deviceShopLinks(device: {
+  name: string;
+  amazonUrl?: string;
+  amazonLinks?: { name: string; url: string }[];
+}): DeviceShopLink[] {
+  if (device.amazonLinks && device.amazonLinks.length > 0) {
+    return device.amazonLinks
+      .map((l) => ({ href: l.url.trim(), label: `Shop ${l.name} at Amazon` }))
+      .filter((l) => l.href && isAmazonUrl(l.href));
+  }
+  const one = deviceShopLink(device);
+  return one ? [one] : [];
+}

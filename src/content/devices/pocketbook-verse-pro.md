@@ -40,8 +40,8 @@ specs:
     - DOCX
     - RTF
     - TXT
-  weight: 176 g
-  dimensions: 112 x 156.5 x 9 mm
+  weight: 186 g
+  dimensions: 108 x 156 x 7.6 mm
 ---
 
 The Verse Pro's strengths are format range and audio. It opens EPUB, PDF, DjVu,

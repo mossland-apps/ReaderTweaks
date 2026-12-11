@@ -37,6 +37,7 @@ export function toDevice(entry: CollectionEntry<'devices'>): Device {
     koreaderSupport: entry.data.koreaderSupport,
     illustration: entry.data.illustration,
     amazonUrl: entry.data.amazonUrl,
+    amazonLinks: entry.data.amazonLinks,
   };
 }
 

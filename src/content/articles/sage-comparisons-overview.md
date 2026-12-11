@@ -3,8 +3,8 @@ title: How the Kobo Sage compares
 device: sage
 section: comparisons
 type: overview
-summary: Where the Sage sits against the Kobo Libra Colour, the Kindle Scribe and the Kobo Clara BW, and which one to pick.
-lastUpdated: 2026-11-22
+summary: Where the Sage sits against the Kobo Libra Colour, the Kindle Scribe and the Kobo Clara Colour / BW, and which one to pick.
+lastUpdated: 2026-12-10
 order: 0
 compareWith:
   - libra-colour
@@ -23,8 +23,8 @@ open ecosystem. It is from 2021, so it is the oldest of the current Kobo line.
   note-taking — proper notebooks, handwriting-to-text, PDF markup — but a closed
   Amazon device, not waterproof, and heavier. Choose the Scribe if writing is a
   major use; choose the Sage for an open reader that also takes notes.
-- **Kobo Clara BW.** The small, cheap Kobo. No buttons, no waterproofing, no
-  stylus, 6-inch screen. Choose it if you want the lightest plain reader and do
+- **Kobo Clara Colour / BW.** The small, cheap Kobos. 6-inch screen, no
+  buttons, no stylus, but waterproof, and the Clara Colour adds colour. Choose it if you want the lightest plain reader and do
   not need the Sage's size or extras.
 
 The specification table below is generated from each device's data.

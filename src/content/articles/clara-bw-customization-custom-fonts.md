@@ -1,19 +1,19 @@
 ---
-title: Add your own fonts to the Kobo Clara BW
+title: Add your own fonts to the Kobo Clara Colour or Clara BW
 pageSlug: custom-fonts
 device: clara-bw
 section: customization
 type: guide
 order: 1
-summary: Copy TrueType or OpenType fonts to a folder on the Clara BW and select them from the reading menu. No extra software needed.
-lastUpdated: 2026-08-27
+summary: Copy TrueType or OpenType fonts to a folder on the Clara and select them from the reading menu. No extra software needed.
+lastUpdated: 2026-12-10
 datePublished: 2026-08-27
 software: Kobo firmware
 difficulty: Easy
 estimatedTime: 10 minutes
 lastTested: 2026-08-25
 whatYouNeed:
-  - Kobo Clara BW
+  - Kobo Clara Colour or Clara BW
   - A computer
   - A USB-C data cable
   - One or more font files in .ttf or .otf format
@@ -25,7 +25,7 @@ searchTerms:
   - Bookerly
   - Literata
 related:
-  - text: "Kobo Clara BW customization"
+  - text: "Kobo Clara Colour / BW customization"
     href: /devices/kobo/clara-bw/customization/
   - text: "What is KOReader, and should you install it?"
     href: /guides/what-is-koreader/
@@ -40,7 +40,7 @@ steps:
       Give the four files matching names, such as "Literata-Regular",
       "Literata-Bold", "Literata-Italic" and "Literata-BoldItalic". Kobo groups a
       family by the part of the name before the first dash.
-  - instruction: Connect the Clara BW to your computer
+  - instruction: Connect the Clara to your computer
     detail: >-
       Use the USB-C cable and choose "Connect" on the device. It appears as a
       drive named KOBOeReader.
@@ -59,10 +59,10 @@ steps:
   - instruction: Eject the drive and unplug
     detail: >-
       Use your computer's eject or "safely remove" option, then disconnect the
-      cable. The Clara BW rebuilds its font list, which takes a few seconds.
+      cable. The Clara rebuilds its font list, which takes a few seconds.
   - instruction: Select the font while reading
     detail: >-
-      Open any book, tap the top centre of the screen for the reading menu, and
+      Open any book, tap the middle of the page for the reading menu, and
       open the font settings (the "Aa" icon). Your added fonts appear in the same
       list as the built-in ones, usually at the bottom. On a 6-inch screen it is
       worth trying the font weight and sharpness sliders as well.
@@ -72,7 +72,7 @@ steps:
       which Kobo does not read. Convert it to .ttf or .otf first.
 ---
 
-Kobo has supported user fonts for years, and the Clara BW is no exception. The
+Kobo has supported user fonts for years, and the Clara is no exception. The
 whole process is copying files into a folder called "fonts" on the device. The
 one detail worth getting right is the file naming: Kobo builds a family from
 files whose names share everything before the first dash, so consistent naming

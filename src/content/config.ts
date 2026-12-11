@@ -16,7 +16,8 @@ const specsSchema = z
     screenSize: z.string().optional(),
     resolution: z.string().optional(),
     ppi: z.string().optional(),
-    color: z.boolean().optional(),
+    // true/false, or a short note for a hub that covers a colour and a B&W model.
+    color: z.union([z.boolean(), z.string()]).optional(),
     frontlight: z.boolean().optional(),
     warmLight: z.boolean().optional(),
     storage: z.string().optional(),
@@ -50,6 +51,8 @@ const devices = defineCollection({
     // Amazon Associates product link for the "Shop … at Amazon" button on the
     // device hub. Leave unset when the device is not sold on Amazon.
     amazonUrl: z.string().url().optional(),
+    // For a hub covering more than one model: one "Shop … at Amazon" button each.
+    amazonLinks: z.array(z.object({ name: z.string(), url: z.string().url() })).default([]),
   }),
 });
 

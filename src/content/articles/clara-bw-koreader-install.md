@@ -1,12 +1,12 @@
 ---
-title: Install KOReader on the Kobo Clara BW
+title: Install KOReader on the Kobo Clara Colour or Clara BW
 pageSlug: install
 device: clara-bw
 section: koreader
 type: guide
 order: 1
-summary: Add KOReader to the Clara BW by copying one package to the device. This keeps the stock Kobo reader intact and adds a KOReader icon to the home screen.
-lastUpdated: 2026-11-23
+summary: Add KOReader to the Clara by copying one package to the device. This keeps the stock Kobo reader intact and adds a KOReader icon to the home screen.
+lastUpdated: 2026-12-10
 datePublished: 2026-08-27
 software: KOReader
 softwareVersion: "2026.07.1"
@@ -14,18 +14,18 @@ difficulty: Easy
 estimatedTime: 15 minutes
 lastTested: 2026-08-25
 whatYouNeed:
-  - Kobo Clara BW
+  - Kobo Clara Colour or Clara BW
   - A computer
   - A USB-C cable that carries data (not a charge-only cable)
   - The KOReader package for Kobo (downloaded in step 2)
 prerequisites:
-  - text: "KOReader on the Kobo Clara BW — what it adds and what it doesn't"
+  - text: "KOReader on the Kobo Clara Colour / BW — what it adds and what it doesn't"
     href: /devices/kobo/clara-bw/koreader/
 nextStep:
-  text: More KOReader guides for the Clara BW
+  text: More KOReader guides for the Clara
   href: /devices/kobo/clara-bw/koreader/
 related:
-  - text: "KOReader won't launch on the Kobo Clara BW"
+  - text: "KOReader won't launch on the Kobo Clara Colour / BW"
     href: /devices/kobo/clara-bw/troubleshooting/koreader-wont-launch/
   - text: "What is KOReader, and should you install it?"
     href: /guides/what-is-koreader/
@@ -38,7 +38,7 @@ searchTerms:
   - one-click install
   - put koreader on kobo
 steps:
-  - instruction: Update the Clara BW to the current firmware first
+  - instruction: Update the Clara to the current firmware first
     detail: >-
       The Kobo software unpacks the KOReader installer during a normal boot, and
       a badly out-of-date system can mishandle that step. On the device, go to
@@ -50,19 +50,19 @@ steps:
       KOReader runs on 6.0, but users have reported problems such as the
       battery showing 0% and the device never going to sleep. Kobo also warns
       that rolling back from 6.0 deletes highlights and sideloaded books.
-  - instruction: Download the right KOReader package for the Clara BW
+  - instruction: Download the right KOReader package for the Clara
     detail: >-
       On the KOReader releases page, take the newest normal release (dated, such
-      as v2026.07.1 — not a "nightly"). The Clara BW is one of the 2024 Kobos on
-      a newer hardware platform, so it needs the file with **"kobov5"** in the
-      name, such as "koreader-kobov5-v2026.07.1.zip" — the same package covers
-      the Clara Colour and Libra Colour. The plain "koreader-kobo" file is for
+      as v2026.07.1 — not a "nightly"). Both Claras are 2024 Kobos on a newer
+      hardware platform, so they need the file with **"kobov5"** in the
+      name, such as "koreader-kobov5-v2026.07.1.zip". The same package covers
+      the Clara Colour, the Clara BW and the Libra Colour. The plain "koreader-kobo" file is for
       older Kobos and the Kindle and Android builds will not run here.
     warning: >-
-      Installing the plain "koreader-kobo" package on a Clara BW is the most
+      Installing the plain "koreader-kobo" package on a Clara is the most
       common reason KOReader will not start on this model. Match the "kobov5"
       file to the device.
-  - instruction: Connect the Clara BW to your computer with the USB-C cable
+  - instruction: Connect the Clara to your computer with the USB-C cable
     detail: >-
       When the Kobo asks what to do, choose "Connect". It appears on your
       computer as a removable drive named KOBOeReader. This is the same storage
@@ -87,7 +87,7 @@ steps:
     warning: >-
       Pulling the cable without ejecting can leave the install half-written and,
       in rare cases, damage the Kobo's library database.
-  - instruction: Wait for the Clara BW to process the update
+  - instruction: Wait for the Clara to process the update
     detail: >-
       The screen shows a progress bar or the word "Installing", may go blank for
       a moment, and the device may restart once. Leave it alone for a minute or
@@ -101,12 +101,12 @@ steps:
       that returns you to the normal Kobo screen.
     tip: >-
       No KOReader tile? Connect and eject the device once more, or restart the
-      Clara BW from Settings, then Device information. KFMon adds the tile on the
+      Clara from Settings, then Device information. KFMon adds the tile on the
       next clean start-up.
 ---
 
 This is the standard way to run KOReader on a Kobo, and it is the same on the
-Clara BW as on the larger models: you copy one package to the device over USB,
+Clara as on the larger models: you copy one package to the device over USB,
 and the Kobo's own software installs it on the next start-up. Nothing is
 overwritten — the stock reader, your library and your settings stay as they
 were, and you switch between the two by opening or closing KOReader.

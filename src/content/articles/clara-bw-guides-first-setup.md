@@ -1,18 +1,18 @@
 ---
-title: Set up a new Kobo Clara BW
+title: Set up a new Kobo Clara Colour or Clara BW
 pageSlug: first-setup
 device: clara-bw
 section: guides
 type: guide
 order: 1
-summary: Take a new Clara BW from the box to a working reader, with a clear explanation of what a Kobo account does and does not require.
-lastUpdated: 2026-11-23
+summary: Take a new Clara Colour or Clara BW from the box to a working reader, with a clear explanation of what a Kobo account does and does not require.
+lastUpdated: 2026-12-10
 datePublished: 2026-08-27
 difficulty: Easy
 estimatedTime: 15 minutes
 lastTested: 2026-08-25
 whatYouNeed:
-  - Kobo Clara BW
+  - Kobo Clara Colour or Clara BW
   - A Wi-Fi network and its password
   - Optionally, a Kobo, Google or Apple account for the Kobo store
 searchTerms:
@@ -23,12 +23,12 @@ searchTerms:
   - skip account
   - activate clara
 related:
-  - text: "Send books to the Kobo Clara BW with Calibre"
+  - text: "Send books to the Kobo Clara Colour / BW with Calibre"
     href: /devices/kobo/clara-bw/calibre/send-books/
-  - text: "Reading gestures on the Kobo Clara BW"
+  - text: "Reading gestures on the Kobo Clara Colour / BW"
     href: /devices/kobo/clara-bw/guides/gestures/
 steps:
-  - instruction: Charge the Clara BW before the first setup
+  - instruction: Charge the Clara before the first setup
     detail: >-
       A new device often ships with a low battery, and setup includes a software
       update that should not be interrupted. Plug it in with the supplied USB-C
@@ -40,7 +40,7 @@ steps:
       language of your books.
   - instruction: Connect to Wi-Fi
     detail: >-
-      Pick your network and enter its password. The Clara BW needs this once to
+      Pick your network and enter its password. The Clara needs this once to
       activate and download its current firmware. After setup you can leave
       Wi-Fi off to save battery and turn it on only when you want to sync or
       shop.
@@ -72,12 +72,12 @@ steps:
       schedule that shifts it automatically after sunset.
   - instruction: Add your books
     detail: >-
-      Connect the Clara BW to a computer with the USB-C cable and copy EPUB
+      Connect the Clara to a computer with the USB-C cable and copy EPUB
       files into any folder on the drive, or use Calibre for a tidier workflow.
       On the home screen, open "My Books" to see them.
 ---
 
-Setting up a Clara BW is short, and the only decision that trips people up is
+Setting up a Clara is short, and the only decision that trips people up is
 the account step. Nothing about the account is mandatory for reading books you
 already own — it exists for the Kobo store, Kobo's reading-stats sync, and
 borrowing from a public library through OverDrive. If none of those matter to

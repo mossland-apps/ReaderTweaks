@@ -1,21 +1,21 @@
 ---
-title: KOReader on the Kobo Clara BW
+title: KOReader on the Kobo Clara Colour and Clara BW
 device: clara-bw
 section: koreader
 type: overview
-summary: What KOReader adds on the Clara BW, how it sits alongside the stock Kobo reader, and why this small model is a popular choice for it.
-lastUpdated: 2026-11-23
+summary: What KOReader adds on the Clara Colour and Clara BW, how it sits alongside the stock Kobo reader, and why this small model is a popular choice for it.
+lastUpdated: 2026-12-10
 order: 0
 software: KOReader
 softwareVersion: "2026.07.1"
 ---
 
-KOReader is a separate reading application that runs on the Clara BW without
+KOReader is a separate reading application that runs on the Clara without
 removing anything. When you install it, the Kobo home screen gains a "KOReader"
 icon; tapping it starts KOReader, and closing KOReader returns you to the normal
 Kobo interface (called **Nickel**, the name of Kobo's own software).
 
-## Why the Clara BW is a favourite for KOReader
+## Why the Claras are a favourite for KOReader
 
 - **It is small, light and cheap**, so it is a low-stakes device to tinker with
   and comfortable to hold for long stretches with KOReader's tighter margins.
@@ -41,7 +41,7 @@ not work inside KOReader. If you use those, you will switch back and forth.
 
 ## Kobo's 6.0 beta and KOReader
 
-Kobo is offering the Clara BW an optional software upgrade called **beta 6.0**. It
+Kobo is offering both Claras an optional software upgrade called **beta 6.0**. It
 is a large change, and community software has not fully caught up. KOReader runs
 on it, but users have reported problems, including the battery showing 0% and
 the device never going to sleep, and fixes are still being worked on. NickelMenu
@@ -52,7 +52,7 @@ changes and why rolling back is risky.
 
 ## Start here
 
-- **[Install KOReader on the Kobo Clara BW](/devices/kobo/clara-bw/koreader/install/)**
+- **[Install KOReader on the Kobo Clara Colour / BW](/devices/kobo/clara-bw/koreader/install/)**
   — the safe method that keeps Nickel intact.
 - If KOReader will not open afterwards, see
-  **[KOReader won't launch on the Kobo Clara BW](/devices/kobo/clara-bw/troubleshooting/koreader-wont-launch/)**.
+  **[KOReader won't launch on the Kobo Clara Colour / BW](/devices/kobo/clara-bw/troubleshooting/koreader-wont-launch/)**.
