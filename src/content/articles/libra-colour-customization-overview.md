@@ -25,4 +25,4 @@ you copy onto the device or settings you toggle.
 ## Start here
 
 - **[Add your own fonts to the Kobo Libra Colour](/devices/kobo/libra-colour/customization/custom-fonts/)**
-- **[Change the sleep and power-off screens on the Kobo Libra Colour](/devices/kobo/libra-colour/customization/sleep-screen/)**
+- **[Show your own images on the Kobo Libra Colour sleep screen](/devices/kobo/libra-colour/customization/sleep-screen/)**

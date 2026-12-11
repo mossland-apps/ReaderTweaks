@@ -1,90 +1,80 @@
 ---
-title: Change the sleep and power-off screens on the Kobo Clara Colour / BW
+title: "Show your own images on the Kobo Clara Colour / BW sleep screen"
 pageSlug: sleep-screen
 device: clara-bw
 section: customization
 type: guide
 order: 2
-summary: Replace the images the Clara shows when it sleeps or powers off with your own, using a hidden settings menu and a folder on the device.
-lastUpdated: 2026-08-27
+summary: "Kobo does not officially support custom sleep screens, but an undocumented folder plus one setting works on many recent Kobos. Here is that method, its limits, and the reliable alternative in KOReader."
+lastUpdated: 2026-12-10
 datePublished: 2026-08-27
-# Hidden 2026-12-10: the developer-settings method below could not be verified
-# against Kobo sources. Flagged for human review before re-publishing.
-draft: true
 software: Kobo firmware
 difficulty: Moderate
 estimatedTime: 15 minutes
-lastTested: 2026-08-25
 whatYouNeed:
-  - Kobo Clara Colour / BW
-  - A computer
-  - A USB-C data cable
-  - One or more images, ideally 1072 x 1448 pixels, as PNG or JPEG
+  - "Kobo Clara Colour / BW"
+  - "A computer and a USB-C data cable"
+  - "One or more images, ideally 1072 x 1448 pixels, as JPEG"
 searchTerms:
   - sleep screen
   - screensaver
-  - standby image
+  - custom screensaver kobo
   - power off screen
   - custom image
   - book cover sleep
-  - developer settings
-  - dev mode
+  - show book covers full screen
+  - koreader sleep screen
 related:
   - text: "Kobo Clara Colour / BW customization"
     href: /devices/kobo/clara-bw/customization/
-  - text: "Add your own fonts to the Kobo Clara Colour / BW"
-    href: /devices/kobo/clara-bw/customization/custom-fonts/
+  - text: "What is KOReader, and should you install it?"
+    href: /guides/what-is-koreader/
 steps:
-  - instruction: Understand the two options first
+  - instruction: "Know what Kobo does and does not support"
     detail: >-
-      Out of the box, the Clara can show the cover of the book you are reading
-      when it sleeps — turn that on under Settings, then "Energy saving and
-      privacy". This guide is for the other case: showing your own fixed images
-      instead.
-  - instruction: Prepare your images
+      Kobo's help centre does not describe a way to use your own sleep images.
+      The method below is an undocumented feature that The eBook Reader blog
+      reported in 2023, tested on a Kobo Sage with firmware 4.37. It is not
+      guaranteed on every model or firmware version, and some readers report it
+      does not work for them. If it fails, the KOReader method at the end is
+      documented and reliable.
+  - instruction: "Prepare your images"
     detail: >-
-      The Clara screen is 1072 by 1448 pixels. Portrait images that match
-      that size look best. Convert them to greyscale PNG or JPEG first if you
-      want to see exactly how they will appear, since the panel shows a limited
-      range of grey.
-  - instruction: Open the hidden developer settings
+      Portrait images at 1072 x 1448 pixels fit the Clara screen best. JPEG is
+      the format that was tested. On the Clara Colour, colour images can be
+      used; on the Clara BW, greyscale images show you exactly how they will
+      look.
+  - instruction: "Create a \"screensaver\" folder in the hidden .kobo folder"
     detail: >-
-      On the home screen, open the menu, then Settings, then "Device
-      information". Tap the firmware version line repeatedly — about seven times
-      — until a "Developer options" or "Developer settings" entry appears in the
-      settings list.
-    warning: >-
-      Developer settings contain options that can disable Wi-Fi syncing or wipe
-      data. Change only the one setting named in the next step and leave the rest
-      alone.
-  - instruction: Turn on custom screensaver images
+      Connect the Kobo to your computer by USB and open the KOBOeReader drive.
+      Turn on "show hidden files" so you can see the ".kobo" folder. Inside it,
+      create a folder named exactly "screensaver" and copy your images into it.
+  - instruction: "Eject the Kobo and turn on full-screen covers"
     detail: >-
-      In Developer settings, enable the option whose name mentions "screensaver"
-      or "custom screensaver images". This tells the Clara to look for a
-      folder of images instead of using the built-in artwork.
-  - instruction: Connect the device and add the images
+      Eject the drive safely and unplug. On the Kobo, go to More, then Settings,
+      then "Energy saving and privacy", and tick "Show book covers full screen".
+      With images in the screensaver folder, the Kobo shows one of them when it
+      sleeps — picked at random if there are several. With the folder empty, it
+      shows the cover of the book you are reading.
+  - instruction: "If it does not work: use KOReader instead"
     detail: >-
-      Connect over USB and open the KOBOeReader drive. Open the ".kobo" folder
-      (turn on "show hidden files" if you cannot see it), and inside it create a
-      folder called "screensaver". Copy your images there.
-  - instruction: Eject, unplug and test
+      KOReader has its own documented sleep-screen setting. With KOReader
+      installed, open its top menu, then the gear icon, then Screen, then "Sleep
+      screen", where you can choose a book cover or a custom image. Copy your
+      images into any folder on the device, then pick that folder under "Sleep
+      screen", then "Wallpaper", then "Custom images". KOReader says properly
+      dithered greyscale images look best.
+    tip: >-
+      KOReader's setting applies when you put the device to sleep while KOReader
+      is open; the stock Kobo software keeps its own sleep screen.
+  - instruction: "To go back to the default"
     detail: >-
-      Eject the drive safely and disconnect. Press the power button once to
-      sleep the device. It should now show one of your images, picked at random
-      if you added more than one. Power off fully to check the power-off screen
-      as well.
-  - instruction: To go back to the default
-    detail: >-
-      Return to Developer settings and turn the custom screensaver option off,
-      or delete the images from the "screensaver" folder. The built-in artwork
-      returns on the next sleep.
+      Delete the images from the ".kobo/screensaver" folder, or untick "Show
+      book covers full screen". The standard sleep screen returns.
 ---
 
-The Clara keeps custom sleep images behind a developer menu that is hidden by
-default. Reaching it means tapping the firmware version a few times, which is a
-deliberate Kobo design so it is not changed by accident. Once the option is on,
-the device simply displays whatever images you put in a "screensaver" folder. If
-all you want is the cover of your current book, you do not need any of this —
-that is a normal setting under "Energy saving and privacy". Note that the image
-size for the Clara's 6-inch screen is smaller than for the larger Kobo
-models, so images made for a Libra will be scaled.
+Kobo does not officially offer custom sleep screens. An undocumented folder,
+".kobo/screensaver", combined with the "Show book covers full screen" setting
+does the job on many recent Kobos, but it is not guaranteed — Kobo could change
+or remove it in any update. If it does not work on your Clara, KOReader's
+documented sleep-screen setting is the reliable route to your own images.

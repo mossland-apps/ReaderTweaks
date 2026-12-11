@@ -30,4 +30,4 @@ no jailbreak.
 
 - **[Add your own fonts to the PocketBook InkPad Color 3](/devices/pocketbook/pocketbook-inkpad-color-3/customization/custom-fonts/)**
 - **[Remap the page-turn buttons on the PocketBook InkPad Color 3](/devices/pocketbook/pocketbook-inkpad-color-3/customization/key-mapping/)**
-- **[Change the sleep and power-off screens on the PocketBook InkPad Color 3](/devices/pocketbook/pocketbook-inkpad-color-3/customization/sleep-screen/)**
+- **[Set your own power-off screen on the PocketBook InkPad Color 3](/devices/pocketbook/pocketbook-inkpad-color-3/customization/sleep-screen/)**

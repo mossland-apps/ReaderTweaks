@@ -1,68 +1,68 @@
 ---
-title: Change the sleep and power-off screens on the PocketBook InkPad 4
+title: "Set your own power-off screen on the PocketBook InkPad 4"
 pageSlug: sleep-screen
 device: pocketbook-inkpad-4
 section: customization
 type: guide
 order: 3
-summary: Replace the images the InkPad 4 shows when it sleeps or powers off with your own, using normal settings and a folder on the device — no hidden menu.
-lastUpdated: 2026-09-01
+summary: "PocketBook calls the image shown when the device is off its \"logo\". Set it to the cover of your last book under Personalize, or to any picture of your own from the Gallery app."
+lastUpdated: 2026-12-10
 datePublished: 2026-09-01
 software: PocketBook firmware
 difficulty: Easy
 estimatedTime: 10 minutes
-lastTested: 2026-08-30
 whatYouNeed:
-  - PocketBook InkPad 4
-  - A computer
-  - A USB-C data cable
-  - One or more images at 1404 x 1872 pixels, as PNG or JPEG
+  - "PocketBook InkPad 4"
+  - "A computer and a USB-C data cable, to copy pictures across"
+  - "Optional — your own images, ideally 1404 x 1872 pixels (JPEG, PNG, BMP or TIFF)"
 searchTerms:
+  - power off logo
+  - logos setting
   - sleep screen
   - screensaver
-  - power off logo
-  - standby image
   - custom image
-  - book cover sleep
+  - book cover
+  - set as logo
 related:
   - text: "PocketBook InkPad 4 customization"
     href: /devices/pocketbook/pocketbook-inkpad-4/customization/
-  - text: "Add your own fonts to the PocketBook InkPad 4"
-    href: /devices/pocketbook/pocketbook-inkpad-4/customization/custom-fonts/
+  - text: "How to get books onto a PocketBook"
+    href: /guides/pocketbook-get-books-on/
 steps:
-  - instruction: Decide between a book cover and your own images
+  - instruction: "Know what the logo is"
     detail: >-
-      Under Settings, then "Personalize", the InkPad 4 can show the cover of the
-      book you are reading on the sleep screen. This guide is for the other
-      option — showing your own fixed images.
-  - instruction: Prepare your images
+      PocketBook's manual describes "Logos" as the image displayed when the
+      device is off. The manual does not describe a separate image for sleep, so
+      this guide covers the power-off screen.
+  - instruction: "Use the cover of your last book"
     detail: >-
-      The screen is 1404 by 1872 pixels. Portrait images at that size look best.
-      Greyscale PNG or JPEG shows you exactly how they will appear, since the
-      panel has a limited range of grey.
-  - instruction: Connect the device and add the images
+      On the InkPad 4, open Settings, then Personalize, then Logos, and choose
+      the book cover option. The device then shows the cover of the last book
+      you opened when it is switched off.
+  - instruction: "Copy your own picture to the device"
     detail: >-
-      Connect over USB and open the drive. In the "system" folder there is a
-      "logo" folder (create it if missing). Copy the image you want for the sleep
-      screen there, and note its file name.
-  - instruction: Point the sleep screen at your image
+      To use your own image instead, connect the InkPad 4 to your computer by
+      USB and copy the picture across. Portrait images at 1404 x 1872 pixels fit
+      the screen best. The device opens JPEG, PNG, BMP and TIFF images, and its
+      Gallery app shows the pictures stored on it.
+  - instruction: "Set the picture as the logo from Gallery"
     detail: >-
-      On the InkPad 4, open Settings, then "Personalize", then "Logo" (or
-      "Standby screen"). Choose "Select image" and pick the file you copied.
-      There is a matching "Power-off Logo" setting for the screen shown when the
-      device is fully off.
-  - instruction: Test it
+      Open the Gallery app and the picture. Switch to editing mode and open the
+      menu: the manual says that in editing mode you can zoom with two fingers
+      and set the selected area as the logo. Choose the area you want and set it
+      as the power-off logo.
+  - instruction: "Test it"
     detail: >-
-      Press the power button once to sleep the device and confirm your image
-      appears. Power off completely to check the power-off screen.
-  - instruction: To go back to the default
+      Hold the power button to switch the InkPad 4 off and check your picture
+      appears.
+  - instruction: "To go back"
     detail: >-
-      In the same Personalize menu, set the Logo and Power-off Logo back to
-      "Standard" or "Book cover". The built-in artwork returns.
+      Open Settings, then Personalize, then Logos again and choose a different
+      option, such as the book cover.
 ---
 
-PocketBook makes custom sleep screens a normal setting — no developer menu, no
-tapping a version number seven times like on a Kobo. Copy an image into the
-"system/logo" folder, then choose it under Personalize. The InkPad 4 keeps the
-sleep screen and the fully-off screen as two separate settings, so you can use a
-different image for each.
+PocketBook makes the power-off image an ordinary setting: the cover of your last
+book with one tap under Settings, Personalize, Logos, or any picture of your own
+set from the Gallery app. These steps follow PocketBook's own manual; menu names
+can vary slightly between firmware versions, but the Personalize menu is shared
+across current PocketBook readers.

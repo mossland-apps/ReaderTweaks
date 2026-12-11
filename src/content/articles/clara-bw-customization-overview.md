@@ -28,3 +28,4 @@ settings you toggle.
 ## Start here
 
 - **[Add your own fonts to the Kobo Clara Colour / BW](/devices/kobo/clara-bw/customization/custom-fonts/)**
+- **[Show your own images on the Kobo Clara Colour / BW sleep screen](/devices/kobo/clara-bw/customization/sleep-screen/)**
