@@ -24,8 +24,8 @@ searchTerms:
 related:
   - text: "Get documents onto the reMarkable Paper Pure"
     href: /devices/remarkable/remarkable-paper-pure/guides/get-documents-on/
-  - text: "Custom templates on the reMarkable Paper Pure"
-    href: /devices/remarkable/remarkable-paper-pure/customization/custom-templates/
+  - text: "Custom templates on a reMarkable"
+    href: /guides/remarkable-custom-templates/
 steps:
   - instruction: Create a notebook and pick a template
     detail: >-

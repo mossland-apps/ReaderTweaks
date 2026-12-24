@@ -128,8 +128,8 @@ recovery: >-
 related:
   - text: "Set up a new Kobo Clara Colour / BW"
     href: /devices/kobo/clara-bw/guides/first-setup/
-  - text: "KOReader won't launch on the Kobo Clara Colour / BW"
-    href: /devices/kobo/clara-bw/troubleshooting/koreader-wont-launch/
+  - text: "KOReader won't launch on a Kobo"
+    href: /guides/kobo-koreader-wont-launch/
 ---
 
 Try the fixes in the order the decision tree points to. A long charge plus a

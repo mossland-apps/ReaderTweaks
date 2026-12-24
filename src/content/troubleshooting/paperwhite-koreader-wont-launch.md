@@ -117,8 +117,6 @@ recovery: >-
   jailbreak, KPM and KOReader together and restores the stock software; a Reset
   erases downloaded books but not Amazon purchases.
 related:
-  - text: "Install KOReader on the Kindle Paperwhite"
-    href: /devices/kindle/paperwhite/koreader/install/
   - text: "Installing KOReader on a Kindle in 2026: the KPM method"
     href: /guides/koreader-on-kindle-2026/
 ---

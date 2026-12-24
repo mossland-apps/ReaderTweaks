@@ -46,4 +46,4 @@ instead.
 
 ## Start here
 
-- **[Install KOReader on the reMarkable Paper Pro Move](/devices/remarkable/remarkable-paper-pro-move/koreader/install/)**
+- **[How to install KOReader on a reMarkable](/guides/koreader-on-remarkable/)**

@@ -50,9 +50,7 @@ fixes arrive in updates.
 ## Start here
 
 - **[Installing KOReader on a Kindle in 2026: the KPM method](/guides/koreader-on-kindle-2026/)**
-  — the background and the current shape of the process.
-- **[Install KOReader on the Kindle Colorsoft](/devices/kindle/colorsoft/koreader/install/)**
-  — the steps for an earlier Colorsoft.
+  — the full process, step by step, with notes for the earlier Colorsoft models.
 
 The maintained, firmware-specific jailbreak instructions live at
 kindlemodding.org — start with its jailbreak wizard.

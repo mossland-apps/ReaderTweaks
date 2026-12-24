@@ -25,5 +25,5 @@ the SSH access it provides.
 
 ## Start here
 
-- **[Custom templates on the reMarkable Paper Pro](/devices/remarkable/remarkable-paper-pro/customization/custom-templates/)**
+- **[Custom templates on a reMarkable](/guides/remarkable-custom-templates/)**
 - **[Reading and writing settings on the reMarkable Paper Pro](/devices/remarkable/remarkable-paper-pro/customization/reading-and-writing-settings/)**

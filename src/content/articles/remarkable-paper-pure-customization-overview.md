@@ -27,5 +27,5 @@ platform than on the reMarkable 2.
 
 ## Start here
 
-- **[Custom templates on the reMarkable Paper Pure](/devices/remarkable/remarkable-paper-pure/customization/custom-templates/)**
+- **[Custom templates on a reMarkable](/guides/remarkable-custom-templates/)**
 - **[Reading and writing settings on the reMarkable Paper Pure](/devices/remarkable/remarkable-paper-pure/customization/reading-and-writing-settings/)**

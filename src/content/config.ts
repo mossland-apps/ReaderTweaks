@@ -181,7 +181,7 @@ const learn = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(),
-    category: z.enum(['koreader', 'concepts', 'software', 'formats', 'buying', 'boox']),
+    category: z.enum(['koreader', 'concepts', 'software', 'formats', 'buying', 'boox', 'kobo', 'kindle', 'pocketbook', 'remarkable']),
     lastUpdated: z.coerce.date(),
     order: z.number().default(0),
     draft: z.boolean().default(false),

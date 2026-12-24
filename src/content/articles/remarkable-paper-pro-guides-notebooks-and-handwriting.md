@@ -24,8 +24,8 @@ searchTerms:
 related:
   - text: "Get documents onto the reMarkable Paper Pro"
     href: /devices/remarkable/remarkable-paper-pro/guides/get-documents-on/
-  - text: "Custom templates on the reMarkable Paper Pro"
-    href: /devices/remarkable/remarkable-paper-pro/customization/custom-templates/
+  - text: "Custom templates on a reMarkable"
+    href: /guides/remarkable-custom-templates/
 steps:
   - instruction: Create a notebook and pick a template
     detail: >-

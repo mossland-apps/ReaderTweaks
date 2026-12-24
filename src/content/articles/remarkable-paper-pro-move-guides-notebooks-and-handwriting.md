@@ -25,8 +25,8 @@ searchTerms:
 related:
   - text: "Get documents onto the reMarkable Paper Pro Move"
     href: /devices/remarkable/remarkable-paper-pro-move/guides/get-documents-on/
-  - text: "Custom templates on the reMarkable Paper Pro Move"
-    href: /devices/remarkable/remarkable-paper-pro-move/customization/custom-templates/
+  - text: "Custom templates on a reMarkable"
+    href: /guides/remarkable-custom-templates/
 steps:
   - instruction: Create a notebook and pick a template
     detail: >-

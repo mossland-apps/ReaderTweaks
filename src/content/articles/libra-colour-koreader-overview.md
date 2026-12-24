@@ -50,4 +50,4 @@ changes and why rolling back is risky.
 1. **[Install KOReader on the Kobo Libra Colour](/devices/kobo/libra-colour/koreader/install/)**
    — the safe method that keeps Nickel intact.
 2. If KOReader will not open after installing, see
-   **[KOReader won't launch on the Kobo Libra Colour](/devices/kobo/libra-colour/troubleshooting/koreader-wont-launch/)**.
+   **[KOReader won't launch on a Kobo](/guides/kobo-koreader-wont-launch/)**.

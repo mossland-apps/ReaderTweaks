@@ -120,8 +120,8 @@ recovery: >-
 related:
   - text: "Set up a new Kobo Sage"
     href: /devices/kobo/sage/guides/first-setup/
-  - text: "KOReader won't launch on the Kobo Sage"
-    href: /devices/kobo/sage/troubleshooting/koreader-wont-launch/
+  - text: "KOReader won't launch on a Kobo"
+    href: /guides/kobo-koreader-wont-launch/
 ---
 
 Try the fixes in the order the decision tree points to. A long charge of the bare

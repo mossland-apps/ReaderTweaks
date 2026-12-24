@@ -30,4 +30,4 @@ no jailbreak.
 
 - **[Add your own fonts to the PocketBook Verse Pro](/devices/pocketbook/pocketbook-verse-pro/customization/custom-fonts/)**
 - **[Remap the page-turn buttons on the PocketBook Verse Pro](/devices/pocketbook/pocketbook-verse-pro/customization/key-mapping/)**
-- **[Set your own power-off screen on the PocketBook Verse Pro](/devices/pocketbook/pocketbook-verse-pro/customization/sleep-screen/)**
+- **[Set your own power-off screen on a PocketBook](/guides/pocketbook-power-off-screen/)**

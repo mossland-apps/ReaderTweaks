@@ -37,4 +37,4 @@ Nickel to take notes.
 - **[Install KOReader on the Kobo Sage](/devices/kobo/sage/koreader/install/)**
   — the safe method that keeps Nickel intact.
 - If KOReader will not open afterwards, see
-  **[KOReader won't launch on the Kobo Sage](/devices/kobo/sage/troubleshooting/koreader-wont-launch/)**.
+  **[KOReader won't launch on a Kobo](/guides/kobo-koreader-wont-launch/)**.

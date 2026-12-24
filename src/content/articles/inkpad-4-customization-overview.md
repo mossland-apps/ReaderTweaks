@@ -30,4 +30,4 @@ no jailbreak.
 
 - **[Add your own fonts to the PocketBook InkPad 4](/devices/pocketbook/pocketbook-inkpad-4/customization/custom-fonts/)**
 - **[Remap the page-turn buttons on the PocketBook InkPad 4](/devices/pocketbook/pocketbook-inkpad-4/customization/key-mapping/)**
-- **[Set your own power-off screen on the PocketBook InkPad 4](/devices/pocketbook/pocketbook-inkpad-4/customization/sleep-screen/)**
+- **[Set your own power-off screen on a PocketBook](/guides/pocketbook-power-off-screen/)**

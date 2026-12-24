@@ -55,4 +55,4 @@ changes and why rolling back is risky.
 - **[Install KOReader on the Kobo Clara Colour / BW](/devices/kobo/clara-bw/koreader/install/)**
   — the safe method that keeps Nickel intact.
 - If KOReader will not open afterwards, see
-  **[KOReader won't launch on the Kobo Clara Colour / BW](/devices/kobo/clara-bw/troubleshooting/koreader-wont-launch/)**.
+  **[KOReader won't launch on a Kobo](/guides/kobo-koreader-wont-launch/)**.

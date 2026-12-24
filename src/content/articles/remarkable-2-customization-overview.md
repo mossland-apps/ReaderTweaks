@@ -30,5 +30,5 @@ Toltec tool only supports reMarkable software up to 3.3.
 
 ## Start here
 
-- **[Custom templates on the reMarkable 2](/devices/remarkable/remarkable-2/customization/custom-templates/)**
+- **[Custom templates on a reMarkable](/guides/remarkable-custom-templates/)**
 - **[Reading and writing settings on the reMarkable 2](/devices/remarkable/remarkable-2/customization/reading-and-writing-settings/)**

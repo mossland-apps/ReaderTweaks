@@ -2,7 +2,8 @@
 title: "Installing KOReader on a Kindle in 2026: the KPM method"
 summary: "The Kindle route changed in 2026. Jailbreaks now run in the Kindle's own browser, and KOReader installs through Kindle Package Manager (KPM) instead of KUAL. Here is the current shape of it."
 category: koreader
-lastUpdated: 2026-12-02
+deviceSection: koreader
+lastUpdated: 2026-12-24
 order: 11
 relatedDevices:
   - paperwhite
@@ -77,6 +78,14 @@ is stable:
    top menu and choose exit, which returns you to the normal Kindle interface.
 7. **Update KOReader later** by running `;kpm update` then `;kpm install koreader`
    again. KPM handles the download.
+8. **Optional: make KOReader the reader you land in.** KOReader can start
+   automatically instead of the Kindle reader, set in KOReader's own settings or
+   through a KPM option. Leave it off at first, so the normal interface is easy to
+   get back to while you learn KOReader.
+
+With over-the-air updates blocked you can leave Wi-Fi on, but many people still
+keep the Kindle in Airplane Mode except for deliberate syncs, as a second layer of
+protection against an update slipping through.
 
 ## What can still go wrong
 
@@ -106,6 +115,27 @@ is stable:
 - **Old non-touch Kindles still use the old way.** Kindle 2, 3 and 4 Non-Touch
   cannot use KPM. Those follow the legacy KUAL and manual-copy method, and some
   KOReader features are missing on hardware that old.
+
+## Notes for each model
+
+- **[Kindle Paperwhite](/devices/kindle/paperwhite/koreader/)** — the Paperwhite 5
+  and 6 are covered by Véra on firmware 5.17.1 to 5.19.6. Check your firmware under
+  Settings, then Device Options, then Device Info. The redesigned 2026 Paperwhite is
+  not confirmed as jailbreakable.
+- **[Basic Kindle](/devices/kindle/kindle-basic/koreader/)** — the 2022 and 2024
+  basic Kindles are covered by Véra on firmware 5.17.1 to 5.19.6. The redesigned
+  2026 basic Kindle is not confirmed. On the entry model a replacement is cheap, but
+  redoing the setup after an unwanted update is still an afternoon, so the update
+  block matters just as much.
+- **[Kindle Colorsoft](/devices/kindle/colorsoft/koreader/)** — only the earlier
+  (2024 and 2025) Colorsoft models, and only on firmware **5.18.1** to 5.19.6, can be
+  jailbroken today; the 2026 Colorsoft is not confirmed. KOReader's colour support
+  on this screen is still rough: ghosting or odd colours in colour pictures are
+  KOReader, not a fault. Update KOReader with KPM from time to time, since colour
+  fixes arrive in updates.
+- **[Kindle Scribe](/devices/kindle/scribe/koreader/)** — the 2022 and 2024 Scribes
+  are covered by Véra, but not the 11-inch 2025 models. Even where it works,
+  KOReader has no pen support, so it is a poor fit for a Scribe.
 
 ## Where the real instructions are
 

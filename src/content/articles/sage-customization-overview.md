@@ -25,4 +25,4 @@ settings you toggle.
 ## Start here
 
 - **[Add your own fonts to the Kobo Sage](/devices/kobo/sage/customization/custom-fonts/)**
-- **[Show your own images on the Kobo Sage sleep screen](/devices/kobo/sage/customization/sleep-screen/)**
+- **[Show your own images on a Kobo sleep screen](/guides/kobo-sleep-screen/)**

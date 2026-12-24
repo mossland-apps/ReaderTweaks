@@ -27,8 +27,8 @@ nextStep:
 related:
   - text: "What is KOReader, and should you install it?"
     href: /guides/what-is-koreader/
-  - text: "PocketBook InkPad Color 3 won't turn on or is frozen"
-    href: /devices/pocketbook/pocketbook-inkpad-color-3/troubleshooting/wont-turn-on/
+  - text: "A PocketBook won't turn on or is frozen"
+    href: /guides/pocketbook-wont-turn-on/
 searchTerms:
   - install koreader pocketbook
   - koreader pbi

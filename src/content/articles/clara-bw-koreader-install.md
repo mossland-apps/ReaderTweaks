@@ -25,8 +25,8 @@ nextStep:
   text: More KOReader guides for the Clara
   href: /devices/kobo/clara-bw/koreader/
 related:
-  - text: "KOReader won't launch on the Kobo Clara Colour / BW"
-    href: /devices/kobo/clara-bw/troubleshooting/koreader-wont-launch/
+  - text: "KOReader won't launch on a Kobo"
+    href: /guides/kobo-koreader-wont-launch/
   - text: "What is KOReader, and should you install it?"
     href: /guides/what-is-koreader/
 searchTerms:
@@ -114,4 +114,4 @@ were, and you switch between the two by opening or closing KOReader.
 The one part people get wrong is step 4 — the files have to land at the top
 level of the drive, not inside a folder. If KOReader does not appear after the
 device restarts, that is almost always why; the fix is in the
-[troubleshooting guide](/devices/kobo/clara-bw/troubleshooting/koreader-wont-launch/).
+[troubleshooting guide](/guides/kobo-koreader-wont-launch/).

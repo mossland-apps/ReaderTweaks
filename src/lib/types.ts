@@ -173,7 +173,7 @@ export interface LearnArticle {
   slug: string;
   title: string;
   summary: string;
-  category: 'koreader' | 'concepts' | 'software' | 'formats' | 'buying' | 'boox';
+  category: 'koreader' | 'concepts' | 'software' | 'formats' | 'buying' | 'boox' | 'kobo' | 'kindle' | 'pocketbook' | 'remarkable';
   lastUpdated: Date;
   order: number;
   body: string;

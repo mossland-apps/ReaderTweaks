@@ -129,10 +129,8 @@ for you over SSH.
 - **Mods do not start by themselves** after a restart. You start them again with
   a triple-press of the power button or from reManager.
 
-Step-by-step guides: [reMarkable 2](/devices/remarkable/remarkable-2/koreader/install/),
-[Paper Pro](/devices/remarkable/remarkable-paper-pro/koreader/install/),
-[Paper Pro Move](/devices/remarkable/remarkable-paper-pro-move/koreader/install/) and
-[Paper Pure](/devices/remarkable/remarkable-paper-pure/koreader/install/).
+Step-by-step guide: [How to install KOReader on a reMarkable](/guides/koreader-on-remarkable/),
+with notes for the reMarkable 2, Paper Pro, Paper Pro Move and Paper Pure.
 
 ## Computers
 

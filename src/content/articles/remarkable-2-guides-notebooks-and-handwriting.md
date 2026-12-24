@@ -24,8 +24,8 @@ searchTerms:
 related:
   - text: "Get documents onto the reMarkable 2"
     href: /devices/remarkable/remarkable-2/guides/get-documents-on/
-  - text: "Custom templates on the reMarkable 2"
-    href: /devices/remarkable/remarkable-2/customization/custom-templates/
+  - text: "Custom templates on a reMarkable"
+    href: /guides/remarkable-custom-templates/
 steps:
   - instruction: Create a notebook and pick a template
     detail: >-

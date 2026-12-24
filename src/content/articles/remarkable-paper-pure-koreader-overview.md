@@ -46,4 +46,4 @@ instead.
 
 ## Start here
 
-- **[Install KOReader on the reMarkable Paper Pure](/devices/remarkable/remarkable-paper-pure/koreader/install/)**
+- **[How to install KOReader on a reMarkable](/guides/koreader-on-remarkable/)**

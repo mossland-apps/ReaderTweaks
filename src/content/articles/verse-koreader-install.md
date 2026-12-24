@@ -27,8 +27,8 @@ nextStep:
 related:
   - text: "What is KOReader, and should you install it?"
     href: /guides/what-is-koreader/
-  - text: "PocketBook Verse won't turn on or is frozen"
-    href: /devices/pocketbook/pocketbook-verse/troubleshooting/wont-turn-on/
+  - text: "A PocketBook won't turn on or is frozen"
+    href: /guides/pocketbook-wont-turn-on/
 searchTerms:
   - install koreader pocketbook
   - koreader pbi

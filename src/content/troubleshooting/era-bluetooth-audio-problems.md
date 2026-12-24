@@ -112,8 +112,8 @@ recovery: >-
 related:
   - text: "Read aloud and play audiobooks on the PocketBook Era"
     href: /devices/pocketbook/pocketbook-era/guides/audio-and-tts/
-  - text: "The PocketBook Era won't turn on or is frozen"
-    href: /devices/pocketbook/pocketbook-era/troubleshooting/wont-turn-on/
+  - text: "A PocketBook won't turn on or is frozen"
+    href: /guides/pocketbook-wont-turn-on/
 ---
 
 Most Bluetooth trouble on the Era clears by forgetting the headphones and
