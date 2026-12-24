@@ -18,8 +18,8 @@ layers on top, not a folder of files.
   adding font files to a folder.
 - **The Navigation Ball** — a floating on-screen button with shortcuts to
   refresh, back, volume and app switching — and edge-swipe gestures.
-- **Per-app display behaviour** — the optimisation dialog that sets refresh mode,
-  colour versus black-and-white, contrast, DPI and animation handling for each
+- **Per-app display behaviour** — EinkWise and the App Optimization panel, which set refresh mode,
+  colour, contrast, DPI and text boldness for each
   app.
 - **Note templates** — the page style behind every notebook, chosen per notebook
   or per page from a large built-in set.
@@ -29,7 +29,7 @@ layers on top, not a folder of files.
 
 ## Start here
 
-- **[Add your own fonts to the BOOX Note Air 4 C](/devices/boox/boox-note-air-4-c/customization/custom-fonts/)**
+- **[Add your own fonts to a BOOX e-reader](/guides/boox-custom-fonts/)**
 - **[Set up the Navigation Ball and gestures on the BOOX Note Air 4 C](/devices/boox/boox-note-air-4-c/customization/navigation-ball-and-gestures/)**
-- **[Optimise a single app on the BOOX Note Air 4 C](/devices/boox/boox-note-air-4-c/customization/optimise-an-app/)**
+- **[Optimise a single app on a BOOX e-reader](/guides/boox-optimise-an-app/)**
 - **[Choose and use note templates on the BOOX Note Air 4 C](/devices/boox/boox-note-air-4-c/customization/note-templates/)**

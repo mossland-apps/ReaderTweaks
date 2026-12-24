@@ -25,10 +25,10 @@ searchTerms:
   - fingerprint
   - power button fingerprint
 related:
-  - text: "Install reading apps on the BOOX Page"
-    href: /devices/boox/boox-page/guides/install-reading-apps/
-  - text: "Make Android apps look right on the BOOX Page"
-    href: /devices/boox/boox-page/guides/refresh-modes/
+  - text: "Install reading apps on a BOOX e-reader"
+    href: /guides/boox-install-reading-apps/
+  - text: "BOOX refresh modes: which to use, and how to stop ghosting"
+    href: /guides/boox-refresh-modes/
 steps:
   - instruction: Charge the Page before setup
     detail: >-

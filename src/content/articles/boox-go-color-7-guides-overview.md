@@ -21,7 +21,7 @@ gestures and the per-app optimisation dialog.
 
 - **[Set up a new BOOX Go Color 7](/devices/boox/boox-go-color-7/guides/first-setup/)**
   — the BOOX account, Google sign-in, and the Play Store.
-- **[Install reading apps on the BOOX Go Color 7](/devices/boox/boox-go-color-7/guides/install-reading-apps/)**
+- **[Install reading apps on a BOOX e-reader](/guides/boox-install-reading-apps/)**
   — Kindle, Kobo, Libby and others, and what to do right after installing each.
-- **[Make Android apps look right on the BOOX Go Color 7](/devices/boox/boox-go-color-7/guides/refresh-modes/)**
+- **[BOOX refresh modes: which to use, and how to stop ghosting](/guides/boox-refresh-modes/)**
   — the refresh modes and why the stock settings look wrong.

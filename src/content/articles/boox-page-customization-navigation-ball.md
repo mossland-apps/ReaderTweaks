@@ -25,8 +25,8 @@ searchTerms:
 related:
   - text: "BOOX Page customization"
     href: /devices/boox/boox-page/customization/
-  - text: "Make Android apps look right on the BOOX Page"
-    href: /devices/boox/boox-page/guides/refresh-modes/
+  - text: "BOOX refresh modes: which to use, and how to stop ghosting"
+    href: /guides/boox-refresh-modes/
 steps:
   - instruction: Swap or remap the page-turn buttons
     detail: >-

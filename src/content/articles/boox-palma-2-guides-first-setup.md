@@ -25,8 +25,8 @@ searchTerms:
   - fingerprint
   - no sim
 related:
-  - text: "Install apps on the BOOX Palma 2"
-    href: /devices/boox/boox-palma-2/guides/install-reading-apps/
+  - text: "Install reading apps on a BOOX e-reader"
+    href: /guides/boox-install-reading-apps/
   - text: "Use the BOOX Palma 2 one-handed"
     href: /devices/boox/boox-palma-2/guides/one-handed-use/
 steps:

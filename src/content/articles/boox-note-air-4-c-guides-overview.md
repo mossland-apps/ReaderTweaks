@@ -22,9 +22,9 @@ gestures, the per-app optimisation dialog and note templates.
 
 - **[Set up a new BOOX Note Air 4 C](/devices/boox/boox-note-air-4-c/guides/first-setup/)**
   — the BOOX account, Google sign-in, the Play Store, and pairing the pen.
-- **[Install reading apps on the BOOX Note Air 4 C](/devices/boox/boox-note-air-4-c/guides/install-reading-apps/)**
+- **[Install reading apps on a BOOX e-reader](/guides/boox-install-reading-apps/)**
   — Kindle, Kobo, Libby and others, and what to do right after installing each.
-- **[Make Android apps look right on the BOOX Note Air 4 C](/devices/boox/boox-note-air-4-c/guides/refresh-modes/)**
-  — the refresh modes, colour versus black-and-white, and why the stock settings look wrong.
+- **[BOOX refresh modes: which to use, and how to stop ghosting](/guides/boox-refresh-modes/)**
+  — the refresh modes, what differs on colour screens, and why the stock settings look wrong.
 - **[Notes and PDF markup on the BOOX Note Air 4 C](/devices/boox/boox-note-air-4-c/guides/notes-and-markup/)**
   — the stylus, the BOOX Notes app, writing on PDFs, and getting notes off the device.

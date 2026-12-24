@@ -24,8 +24,8 @@ prerequisites:
 related:
   - text: "Calibre basics: managing your own ebook library"
     href: /guides/calibre-basics/
-  - text: "Install apps on the BOOX Palma 2"
-    href: /devices/boox/boox-palma-2/guides/install-reading-apps/
+  - text: "Install reading apps on a BOOX e-reader"
+    href: /guides/boox-install-reading-apps/
 searchTerms:
   - calibre boox palma
   - mtp android file transfer

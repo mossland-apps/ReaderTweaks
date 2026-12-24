@@ -83,10 +83,10 @@ recovery: >-
   erases the device's internal storage but not a microSD card or cloud-synced
   content. Only reset if targeted fixes fail.
 related:
-  - text: "Install reading apps on the BOOX Palma 2"
-    href: /devices/boox/boox-palma-2/guides/install-reading-apps/
-  - text: "The BOOX Palma 2 won't turn on or is frozen"
-    href: /devices/boox/boox-palma-2/troubleshooting/wont-turn-on/
+  - text: "Install reading apps on a BOOX e-reader"
+    href: /guides/boox-install-reading-apps/
+  - text: "A BOOX e-reader won't turn on or is frozen"
+    href: /guides/boox-wont-turn-on/
 ---
 
 Start by turning Wi-Fi off between syncs and restricting background apps — that

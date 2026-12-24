@@ -25,10 +25,10 @@ searchTerms:
   - onyx account
   - gsf id
 related:
-  - text: "Install reading apps on the BOOX Go Color 7"
-    href: /devices/boox/boox-go-color-7/guides/install-reading-apps/
-  - text: "Make Android apps look right on the BOOX Go Color 7"
-    href: /devices/boox/boox-go-color-7/guides/refresh-modes/
+  - text: "Install reading apps on a BOOX e-reader"
+    href: /guides/boox-install-reading-apps/
+  - text: "BOOX refresh modes: which to use, and how to stop ghosting"
+    href: /guides/boox-refresh-modes/
 steps:
   - instruction: Charge the Go Color 7 before setup
     detail: >-

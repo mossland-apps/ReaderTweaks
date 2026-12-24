@@ -173,11 +173,12 @@ export interface LearnArticle {
   slug: string;
   title: string;
   summary: string;
-  category: 'koreader' | 'concepts' | 'software' | 'formats' | 'buying';
+  category: 'koreader' | 'concepts' | 'software' | 'formats' | 'buying' | 'boox';
   lastUpdated: Date;
   order: number;
   body: string;
   relatedDevices?: string[];
+  deviceSection?: SectionSlug;
 }
 
 export type AccessoryCategory =

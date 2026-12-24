@@ -26,6 +26,6 @@ on top, not a folder of files.
 
 ## Start here
 
-- **[Add your own fonts to the BOOX Palma 2](/devices/boox/boox-palma-2/customization/custom-fonts/)**
+- **[Add your own fonts to a BOOX e-reader](/guides/boox-custom-fonts/)**
 - **[Set up the Navigation Ball and gestures on the BOOX Palma 2](/devices/boox/boox-palma-2/customization/navigation-ball-and-gestures/)**
-- **[Optimise a single app on the BOOX Palma 2](/devices/boox/boox-palma-2/customization/optimise-an-app/)**
+- **[Optimise a single app on a BOOX e-reader](/guides/boox-optimise-an-app/)**

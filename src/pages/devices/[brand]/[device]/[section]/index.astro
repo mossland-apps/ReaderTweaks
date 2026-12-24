@@ -11,6 +11,7 @@ import {
   loadArticles,
   loadAccessories,
   loadTroubleshooting,
+  loadLearn,
 } from '../../../../../lib/content';
 import { SECTIONS, getSection } from '../../../../../lib/sections';
 import {
@@ -70,6 +71,12 @@ if (sectionSlug === 'comparisons') {
   compareDevices = [device, ...targets];
 }
 
+// Shared brand guides (e.g. one BOOX guide covering every BOOX model) that
+// belong in this section of this device's hub.
+const sharedGuides = (await loadLearn())
+  .filter((l) => l.deviceSection === sectionSlug && l.relatedDevices?.includes(device.slug))
+  .sort((a, b) => a.order - b.order);
+
 let OverviewBody: any = null;
 if (overview) {
   const entry = await getEntry('articles', overview.slug);
@@ -84,12 +91,23 @@ const hasContent =
   troubleshooting.length > 0 ||
   accessories.length > 0 ||
   compareDevices.length > 1 ||
+  sharedGuides.length > 0 ||
   OverviewBody;
+
+// Search-result title and description: use the section's own written overview
+// when there is one, so each of these pages has a unique, specific summary
+// instead of the same template sentence with the device name swapped in.
+const pageTitle = overview?.title ?? `${section.label} for the ${device.name}`;
+let pageDescription = overview?.summary ?? `${section.blurb} For the ${device.name}.`;
+const fixTitles = [...troubleshooting.map((t) => t.title), ...(sectionSlug === 'troubleshooting' ? sharedGuides.map((g) => g.title) : [])];
+if (!overview && fixTitles.length > 0) {
+  pageDescription = `Step-by-step fixes for common ${device.name} problems: ${fixTitles.join('; ')}.`;
+}
 ---
 
 <BaseLayout
-  title={`${device.shortName} — ${section.label}`}
-  description={`${section.blurb} For the ${device.name}.`}
+  title={pageTitle}
+  description={pageDescription}
   path={sectionHref(device, sectionSlug as any)}
   activeNav="devices"
   jsonLd={faqLd ? [breadcrumbJsonLd(trail), faqLd] : breadcrumbJsonLd(trail)}
@@ -137,6 +155,23 @@ const hasContent =
                   {t.software && <span>{t.software}</span>}
                   <span>{t.difficulty}</span>
                   <span>Updated {formatMonthYear(t.lastUpdated)}</span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {sharedGuides.length > 0 && (
+        <ul class="article-list">
+          {sharedGuides.map((g) => (
+            <li>
+              <a href={`/guides/${g.slug}/`}>
+                <span class="article-list__title">{g.title}</span>
+                <span class="article-list__summary">{g.summary}</span>
+                <span class="article-list__meta">
+                  <span>Covers every {brand.name} model, with notes for the {device.shortName}</span>
+                  <span>Updated {formatMonthYear(g.lastUpdated)}</span>
                 </span>
               </a>
             </li>

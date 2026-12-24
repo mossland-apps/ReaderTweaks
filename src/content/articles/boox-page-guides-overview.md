@@ -21,7 +21,7 @@ buttons and gestures, and the per-app optimisation dialog.
 
 - **[Set up a new BOOX Page](/devices/boox/boox-page/guides/first-setup/)** — the
   BOOX account, Google sign-in, the Play Store, and the fingerprint reader.
-- **[Install reading apps on the BOOX Page](/devices/boox/boox-page/guides/install-reading-apps/)**
+- **[Install reading apps on a BOOX e-reader](/guides/boox-install-reading-apps/)**
   — Kindle, Kobo, Libby and others, and what to do right after installing each.
-- **[Make Android apps look right on the BOOX Page](/devices/boox/boox-page/guides/refresh-modes/)**
+- **[BOOX refresh modes: which to use, and how to stop ghosting](/guides/boox-refresh-modes/)**
   — the refresh modes and why the stock settings look wrong.

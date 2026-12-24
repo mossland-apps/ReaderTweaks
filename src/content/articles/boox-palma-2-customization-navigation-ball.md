@@ -19,8 +19,8 @@ prerequisites:
 related:
   - text: "One-handed reading on the BOOX Palma 2"
     href: /devices/boox/boox-palma-2/guides/one-handed-use/
-  - text: "Make Android apps look right on the BOOX Palma 2"
-    href: /devices/boox/boox-palma-2/guides/refresh-modes/
+  - text: "BOOX refresh modes: which to use, and how to stop ghosting"
+    href: /guides/boox-refresh-modes/
 searchTerms:
   - boox navigation ball
   - palma 2 volume key page turn

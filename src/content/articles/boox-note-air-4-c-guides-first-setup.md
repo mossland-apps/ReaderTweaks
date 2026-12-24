@@ -26,10 +26,10 @@ searchTerms:
   - pair boox pen
   - note air 4 c setup
 related:
-  - text: "Install reading apps on the BOOX Note Air 4 C"
-    href: /devices/boox/boox-note-air-4-c/guides/install-reading-apps/
-  - text: "Make Android apps look right on the BOOX Note Air 4 C"
-    href: /devices/boox/boox-note-air-4-c/guides/refresh-modes/
+  - text: "Install reading apps on a BOOX e-reader"
+    href: /guides/boox-install-reading-apps/
+  - text: "BOOX refresh modes: which to use, and how to stop ghosting"
+    href: /guides/boox-refresh-modes/
   - text: "Notes and PDF markup on the BOOX Note Air 4 C"
     href: /devices/boox/boox-note-air-4-c/guides/notes-and-markup/
 steps:

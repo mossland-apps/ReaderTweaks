@@ -22,9 +22,9 @@ and the per-app optimisation dialog.
 - **[Set up a new BOOX Palma 2](/devices/boox/boox-palma-2/guides/first-setup/)**
   — Wi-Fi, the BOOX account, Google sign-in, the Play Store and the fingerprint
   reader.
-- **[Install apps on the BOOX Palma 2](/devices/boox/boox-palma-2/guides/install-reading-apps/)**
+- **[Install reading apps on a BOOX e-reader](/guides/boox-install-reading-apps/)**
   — reading apps, read-it-later apps, and what to do right after installing each.
 - **[Use the BOOX Palma 2 one-handed](/devices/boox/boox-palma-2/guides/one-handed-use/)**
   — volume-key page turns, one-handed gestures, the lanyard, and the camera.
-- **[Make Android apps look right on the BOOX Palma 2](/devices/boox/boox-palma-2/guides/refresh-modes/)**
+- **[BOOX refresh modes: which to use, and how to stop ghosting](/guides/boox-refresh-modes/)**
   — the refresh modes and why the stock settings look wrong.

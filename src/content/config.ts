@@ -181,11 +181,15 @@ const learn = defineCollection({
   schema: z.object({
     title: z.string(),
     summary: z.string(),
-    category: z.enum(['koreader', 'concepts', 'software', 'formats', 'buying']),
+    category: z.enum(['koreader', 'concepts', 'software', 'formats', 'buying', 'boox']),
     lastUpdated: z.coerce.date(),
     order: z.number().default(0),
     draft: z.boolean().default(false),
     relatedDevices: z.array(reference('devices')).default([]),
+    // Shared brand guides: also list this guide on each related device's page for this section.
+    deviceSection: z
+      .enum(['guides', 'koreader', 'calibre', 'customization', 'troubleshooting', 'accessories', 'comparisons'])
+      .optional(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     author: z.string().default('ReaderTweaks'),
   }),

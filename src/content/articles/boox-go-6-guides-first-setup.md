@@ -24,10 +24,10 @@ searchTerms:
   - boox account
   - device not certified
 related:
-  - text: "Install reading apps on the BOOX Go 6"
-    href: /devices/boox/boox-go-6/guides/install-reading-apps/
-  - text: "Make Android apps look right on the BOOX Go 6"
-    href: /devices/boox/boox-go-6/guides/refresh-modes/
+  - text: "Install reading apps on a BOOX e-reader"
+    href: /guides/boox-install-reading-apps/
+  - text: "BOOX refresh modes: which to use, and how to stop ghosting"
+    href: /guides/boox-refresh-modes/
 steps:
   - instruction: Charge the Go 6 before setup
     detail: >-

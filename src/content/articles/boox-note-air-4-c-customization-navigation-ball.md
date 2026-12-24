@@ -23,8 +23,8 @@ searchTerms:
 related:
   - text: "BOOX Note Air 4 C customization"
     href: /devices/boox/boox-note-air-4-c/customization/
-  - text: "Make Android apps look right on the BOOX Note Air 4 C"
-    href: /devices/boox/boox-note-air-4-c/guides/refresh-modes/
+  - text: "BOOX refresh modes: which to use, and how to stop ghosting"
+    href: /guides/boox-refresh-modes/
 steps:
   - instruction: Turn on the Navigation Ball
     detail: >-

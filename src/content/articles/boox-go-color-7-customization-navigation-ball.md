@@ -23,8 +23,8 @@ searchTerms:
 related:
   - text: "BOOX Go Color 7 customization"
     href: /devices/boox/boox-go-color-7/customization/
-  - text: "Make Android apps look right on the BOOX Go Color 7"
-    href: /devices/boox/boox-go-color-7/guides/refresh-modes/
+  - text: "BOOX refresh modes: which to use, and how to stop ghosting"
+    href: /guides/boox-refresh-modes/
 steps:
   - instruction: Turn on the Navigation Ball
     detail: >-

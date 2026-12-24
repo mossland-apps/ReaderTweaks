@@ -93,8 +93,8 @@ recovery: >-
 related:
   - text: "Notes and PDF markup on the BOOX Note Air 4 C"
     href: /devices/boox/boox-note-air-4-c/guides/notes-and-markup/
-  - text: "The BOOX Note Air 4 C won't turn on or is frozen"
-    href: /devices/boox/boox-note-air-4-c/troubleshooting/wont-turn-on/
+  - text: "A BOOX e-reader won't turn on or is frozen"
+    href: /guides/boox-wont-turn-on/
 ---
 
 If the pen skips or needs pressure, replace the tip first — it is the answer

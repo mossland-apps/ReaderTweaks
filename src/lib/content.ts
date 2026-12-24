@@ -123,6 +123,7 @@ export function toLearn(entry: CollectionEntry<'learn'>): LearnArticle {
     order: entry.data.order,
     body: entry.body,
     relatedDevices: entry.data.relatedDevices?.map((r) => r.slug),
+    deviceSection: entry.data.deviceSection,
   };
 }
 

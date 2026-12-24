@@ -24,8 +24,8 @@ prerequisites:
 related:
   - text: "Calibre basics: managing your own ebook library"
     href: /guides/calibre-basics/
-  - text: "Install reading apps on the BOOX Go 6"
-    href: /devices/boox/boox-go-6/guides/install-reading-apps/
+  - text: "Install reading apps on a BOOX e-reader"
+    href: /guides/boox-install-reading-apps/
 searchTerms:
   - calibre boox
   - mtp android file transfer
